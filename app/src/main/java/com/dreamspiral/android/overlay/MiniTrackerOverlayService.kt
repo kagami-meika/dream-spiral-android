@@ -66,8 +66,8 @@ class MiniTrackerOverlayService : Service() {
     private var floorActionTv: TextView? = null
     private var nextFloorTv: TextView? = null
     private var dropBox: LinearLayout? = null
-    private var dropTitleTv: TextView? = null
     private var dropSubTv: TextView? = null
+    private var dropItemsBox: LinearLayout? = null
     private var bossBox: TextView? = null
     private var alertBox: TextView? = null
     private var collapsed = false
@@ -104,20 +104,37 @@ class MiniTrackerOverlayService : Service() {
                 nextFloorTv?.text = st.nextFloorHint
                 nextFloorTv?.visibility = if (st.nextFloorHint.isNotEmpty()) View.VISIBLE else View.GONE
 
-                val nd = st.nextDrop
-                if (nd != null) {
+                val drops = st.nextDrops
+                if (drops.isNotEmpty()) {
                     dropBox?.visibility = View.VISIBLE
-                    val badgeColor = when (nd.rarityKey) {
+                    val first = drops[0]
+                    val headerColor = when (first.rarityKey) {
                         "SSR专属" -> "#D8A657"
                         "SSR通用" -> "#E5C07B"
                         "SR" -> "#B48EAD"
                         else -> "#88C0D0"
                     }
-                    dropBox?.background = sharpBox("#141923", if (nd.isImminent) badgeColor else "#2A3342")
-                    dropTitleTv?.text = "下一目标 [${nd.rarityKey}] ${nd.name} · ${nd.slotLabel}"
-                    dropTitleTv?.setTextColor(Color.parseColor(badgeColor))
-                    dropSubTv?.text = nd.timing
+                    dropBox?.background = sharpBox("#141923", if (first.isImminent) headerColor else "#2A3342")
+                    dropSubTv?.text = if (drops.size > 1) "同场 ×${drops.size} · ${first.timing}" else "下个掉落 · ${first.timing}"
+                    dropItemsBox?.removeAllViews()
+                    for (d in drops) {
+                        val itemCol = when (d.rarityKey) {
+                            "SSR专属" -> "#D8A657"
+                            "SSR通用" -> "#E5C07B"
+                            "SR" -> "#B48EAD"
+                            else -> "#88C0D0"
+                        }
+                        val tv = TextView(this@MiniTrackerOverlayService).apply {
+                            text = "[${d.rarityKey}] ${d.name} · ${d.slotLabel}"
+                            textSize = 11.5f
+                            setTypeface(null, Typeface.BOLD)
+                            setTextColor(Color.parseColor(itemCol))
+                            setPadding(0, dp(2), 0, 0)
+                        }
+                        dropItemsBox?.addView(tv)
+                    }
                 } else {
+                    dropItemsBox?.removeAllViews()
                     dropBox?.visibility = View.GONE
                 }
 
@@ -244,16 +261,15 @@ class MiniTrackerOverlayService : Service() {
                 LinearLayout.LayoutParams.WRAP_CONTENT
             ).apply { topMargin = dp(6) }
         }
-        dropTitleTv = TextView(this).apply {
-            textSize = 11.5f
-            setTypeface(null, Typeface.BOLD)
-        }
         dropSubTv = TextView(this).apply {
             textSize = 10.5f
             setTextColor(Color.parseColor("#C5CEDB"))
         }
-        dropBox?.addView(dropTitleTv)
+        dropItemsBox = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+        }
         dropBox?.addView(dropSubTv)
+        dropBox?.addView(dropItemsBox)
 
         bossBox = TextView(this).apply {
             textSize = 11f

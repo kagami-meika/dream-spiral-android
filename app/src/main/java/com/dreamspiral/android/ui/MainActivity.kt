@@ -66,6 +66,9 @@ class MainActivity : ComponentActivity() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             notifPermLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
+        if (Settings.canDrawOverlays(this)) {
+            MiniTrackerOverlayService.start(this)
+        }
         setContent {
             DreamSpiralTheme {
                 MainScreen(
@@ -465,14 +468,28 @@ private fun DetailTab(st: MainUiState, vm: MainViewModel) {
                 Spacer(Modifier.height(4.dp))
                 Text(st.hud.currentFloorAction, color = DsColors.TextPrimary, fontSize = 12.sp)
             }
-            st.hud.nextDrop?.let { nd ->
+            if (st.hud.nextDrops.isNotEmpty()) {
+                val first = st.hud.nextDrops[0]
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    "下一目标 [${nd.rarityKey}] ${nd.name} · ${nd.slotLabel}（${nd.timing}）",
-                    color = DsColors.Warn,
-                    fontSize = 12.sp,
-                    fontWeight = FontWeight.SemiBold
+                    if (st.hud.nextDrops.size > 1) "下个掉落 · 同场 ×${st.hud.nextDrops.size}（${first.timing}）" else "下个掉落（${first.timing}）",
+                    color = DsColors.TextSecondary,
+                    fontSize = 11.sp
                 )
+                st.hud.nextDrops.forEach { nd ->
+                    val col = when (nd.rarityKey) {
+                        "SSR专属" -> DsColors.SsrOwn
+                        "SSR通用" -> DsColors.Warn
+                        "SR" -> DsColors.Sr
+                        else -> DsColors.R
+                    }
+                    Text(
+                        "[${nd.rarityKey}] ${nd.name} · ${nd.slotLabel}",
+                        color = col,
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                }
             }
         }
 

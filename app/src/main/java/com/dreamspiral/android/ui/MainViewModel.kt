@@ -75,6 +75,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private var cancelFlag = AtomicBoolean(false)
 
     init {
+        startLivePolling()
         viewModelScope.launch {
             adb.uiState.collect { st ->
                 _ui.update { it.copy(adb = st) }
@@ -217,6 +218,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
                 )
             }
             val topPlan = res.plans.firstOrNull()
+            liveSession.attachPlan(null, null, false, _ui.value.turns)
             if (res.ok && topPlan != null) {
                 liveSession.attachPlan(topPlan, liveSession.lastSnapshot, anchor.inMaze, _ui.value.turns)
             }

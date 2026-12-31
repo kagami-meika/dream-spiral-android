@@ -39,7 +39,7 @@ data class LiveHudState(
     val remainingHeadline: String = "在主界面演算并选中一条方案即可开始跟打",
     val currentFloorAction: String = "",
     val nextFloorHint: String = "",
-    val nextDrop: NextDropInfo? = null,
+    val nextDrops: List<NextDropInfo> = emptyList(),
     val bossAdvice: BossTip? = null,
     val alert: LiveNotice? = null,
     val isDrifted: Boolean = false,
@@ -289,6 +289,9 @@ class BossEnergyAdvisor {
 }
 
 class LiveTrackerSession {
+    private data class PlanProgress(val roundIndex: Int, val baseFights: Int, val originFloor: Int)
+    private val planProgress = HashMap<String, PlanProgress>()
+
     var plan: AutoPlanRecord? = null
         private set
     var roundIndex: Int = 0
@@ -301,15 +304,43 @@ class LiveTrackerSession {
         private set
     val advisor = BossEnergyAdvisor()
 
+    private fun planKey(p: AutoPlanRecord): String =
+        p.segs.joinToString(";") { "${it.m}:${it.p}:${it.q}" }
+
+    private fun saveCurrentProgress() {
+        val p = plan ?: return
+        if (p.segs.isNotEmpty()) {
+            planProgress[planKey(p)] = PlanProgress(roundIndex, roundBaseFights, roundOriginFloor)
+        }
+    }
+
     fun attachPlan(newPlan: AutoPlanRecord?, planAnchor: LiveSnapshot?, planStartedInMaze: Boolean, turns: Int = 1) {
-        plan = newPlan
-        roundIndex = 0
-        if (planStartedInMaze && planAnchor?.anchor?.inMaze == true) {
-            roundBaseFights = BossEnergyAdvisor.fights(planAnchor.anchor, planAnchor.wins)
-            roundOriginFloor = planAnchor.anchor.fieldNum
-        } else {
+        if (newPlan == null) {
+            planProgress.clear()
+            plan = null
+            roundIndex = 0
             roundBaseFights = 0
             roundOriginFloor = 0
+            advisor.reset()
+            return
+        }
+        saveCurrentProgress()
+        plan = newPlan
+        val saved = planProgress[planKey(newPlan)]
+        if (saved != null) {
+            roundIndex = saved.roundIndex.coerceIn(0, newPlan.segs.size)
+            roundBaseFights = saved.baseFights
+            roundOriginFloor = saved.originFloor
+        } else {
+            roundIndex = 0
+            if (planStartedInMaze && planAnchor?.anchor?.inMaze == true) {
+                roundBaseFights = BossEnergyAdvisor.fights(planAnchor.anchor, planAnchor.wins)
+                roundOriginFloor = planAnchor.anchor.fieldNum
+            } else {
+                roundBaseFights = 0
+                roundOriginFloor = 0
+            }
+            saveCurrentProgress()
         }
         advisor.reset()
         (lastSnapshot ?: planAnchor)?.let { advisor.observeRest(it, turns) }
@@ -323,6 +354,7 @@ class LiveTrackerSession {
             roundIndex = next
             roundBaseFights = 0
             roundOriginFloor = 0
+            saveCurrentProgress()
             advisor.reset()
             current?.let { advisor.observeRest(it, 1) }
         }
@@ -337,6 +369,7 @@ class LiveTrackerSession {
             if (roundIndex < plan!!.segs.size) roundIndex++
             roundBaseFights = 0
             roundOriginFloor = 0
+            saveCurrentProgress()
             advisor.reset()
         }
         lastSnapshot = fresh
@@ -458,7 +491,7 @@ class LiveTrackerSession {
         }
 
         val curBossDone = a.inMaze && seg.q >= 0 && (a.fieldNum > 55 || (a.fieldNum == 55 && snap.wins > 0))
-        val nextDrop = findNextDrop(curPlan, roundIndex + 1, a.inMaze, deltaFights, seg.p, curBossDone, engine, lang, showLowRarity)
+        val nextDrops = findNextDrops(curPlan, roundIndex + 1, a.inMaze, deltaFights, seg.p, curBossDone, engine, lang, showLowRarity)
         val drift = detectDrift(roundBaseFights, roundOriginFloor, snap, meta, seg)
         val bossTip = if (seg.q >= 0) advisor.evaluateBossTip(snap, max(0, seg.q), turns) else null
         val alert = if (drift != null) LiveNotice(drift, "err") else BossEnergyAdvisor.evaluateLastBattleNotice(snap, remainingPlanned, nextIsBoss, vital)
@@ -471,7 +504,7 @@ class LiveTrackerSession {
             hasPlan = true, roundIndex = roundIndex, totalRounds = curPlan.segs.size,
             roundTitle = roundTitle, remainingHeadline = remainingHeadline,
             currentFloorAction = curAction, nextFloorHint = nextHint,
-            nextDrop = nextDrop, bossAdvice = bossTip, alert = alert,
+            nextDrops = nextDrops, bossAdvice = bossTip, alert = alert,
             isDrifted = drift != null
         )
     }
@@ -489,15 +522,14 @@ class LiveTrackerSession {
         return null
     }
 
-    private fun findNextDrop(
+    private fun findNextDrops(
         plan: AutoPlanRecord, currentRound1: Int, inMaze: Boolean,
         deltaFights: Int, segP: Int, bossDone: Boolean,
         engine: RouteEngine, lang: String, showLowRarity: Boolean
-    ): NextDropInfo? {
+    ): List<NextDropInfo> {
         fun phaseRank(tag: String) = when (tag) { "b", "B", "BOSS" -> 1; "q", "N后" -> 2; else -> 0 }
         var best: RawHit? = null
-        var bestRk = ""
-        var bestNm = ""
+        val batch = ArrayList<Triple<RawHit, String, String>>()
         for (h in plan.hits) {
             val res = engine.resolve(h.gv, h.fv, lang)
             val isSsr = res.rk2 == "SSR通用" || res.rk2 == "SSR专属"
@@ -512,11 +544,21 @@ class LiveTrackerSession {
                     if (h.battle <= postDone) continue
                 }
             }
-            if (best == null || compareHit(h, best) < 0) {
-                best = h; bestRk = res.rk2; bestNm = res.name
+            if (best == null) {
+                best = h
+                batch.add(Triple(h, res.rk2, res.name))
+            } else {
+                val cmp = compareBattle(h, best)
+                if (cmp < 0) {
+                    best = h
+                    batch.clear()
+                    batch.add(Triple(h, res.rk2, res.name))
+                } else if (cmp == 0) {
+                    batch.add(Triple(h, res.rk2, res.name))
+                }
             }
         }
-        if (best == null) return null
+        if (best == null || batch.isEmpty()) return emptyList()
         val ph = phaseRank(best.tag)
         val baseTiming = when (ph) {
             1 -> "第${best.segIdx}轮 · BOSS"
@@ -545,15 +587,17 @@ class LiveTrackerSession {
                 }
             }
         }
-        return NextDropInfo(bestRk, bestNm, "编队第 ${best.pos + 1} 位", baseTiming + suffix, imminent)
+        val fullTiming = baseTiming + suffix
+        return batch
+            .sortedBy { it.first.pos }
+            .map { (hit, rk, nm) -> NextDropInfo(rk, nm, "编队第 ${hit.pos + 1} 位", fullTiming, imminent) }
     }
 
-    private fun compareHit(a: RawHit, b: RawHit): Int {
+    private fun compareBattle(a: RawHit, b: RawHit): Int {
         fun ph(tag: String) = when (tag) { "b", "B", "BOSS" -> 1; "q", "N后" -> 2; else -> 0 }
         var c = a.segIdx.compareTo(b.segIdx); if (c != 0) return c
         c = ph(a.tag).compareTo(ph(b.tag)); if (c != 0) return c
-        c = a.battle.compareTo(b.battle); if (c != 0) return c
-        return a.pos.compareTo(b.pos)
+        return a.battle.compareTo(b.battle)
     }
 
     private fun describeFloor(

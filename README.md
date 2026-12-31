@@ -8,6 +8,10 @@
 3. 开启 **「无线调试」→「使用配对码配对」** 后，悬浮窗与通知栏都会自动出现 6 位配对码输入框；填入即完成配对并自动连接本地 ADB。
 4. 证书持久化在 App 私有目录中，后续只需开启无线调试后点 **「自动连接」** 即可秒连。
 
-## 零本地安卓环境打包 APK（推荐）
+## 零本地安卓环境打包 APK
 1. 先把 PC 版的 `data/*.json` 复制到 `app/src/main/assets/data/`。
-2. 将本目录推送到任意 GitHub 仓库（公开或私有均可），仓库内的 `.github/workflows/build-apk.yml` 会自动在云端安装 JDK 17 + Android SDK + Gradle 并构建 `DreamSpiralAndroid-debug.apk`，构建完成后在 Actions 页面直接下载安装到手机即可。
+2. 将本目录推送到任意 GitHub 仓库，`.github/workflows/build-apk.yml` 会自动在云端构建 `DreamSpiralAndroid-debug.apk`，在 Actions 页面下载安装即可。
+
+## 开源协议与免责声明
+- 本项目源代码基于 **GNU General Public License v3.0 (GPL-3.0)** 开源，详见 [LICENSE](LICENSE)。
+- 本工具为非官方同人辅助工具，仅做本地存档只读解析与离线演算，不修改任何游戏内存或文件。`assets/data/` 目录下的游戏词条与地图数据版权归原著作权方所有。

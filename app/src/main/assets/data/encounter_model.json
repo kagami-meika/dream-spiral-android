@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "confidence": "final",
+ "created": "2026-09-10",
+ "source": "游戏脚本直读: Assets/Lua/Jamaisvu/Expedition/JEE01_001.bytes -> AES-CBC 解密 -> refresh() 内 Field.setEncountRange(105,135) (每次换层执行, 全层类型统一, 不区分 Normal/Gold/Enchant/Treasure)",
+ "evidence": {
+  "lua_path": "Assets/Lua/Jamaisvu/Expedition/JEE01_001.bytes",
+  "bundle": "b991defcf64377cb805d8522abe7e8ca.bundle",
+  "aes_key": "QgiX2ai!A#nbg:Io (社区既定, 见 hbr_tools_community/dec_script.py)",
+  "runtime_chain": "Field.setEncountRange(min,max) -> EncountManager.SetEncountRange (RVA 0x4AE3160, 写 0x40/0x44) -> ResetEncountDistance (0x4AE3114) 调用 UnityEngine.Random.Range(_encountRangeMin,_encountRangeMax)",
+  "cross_check": "用户实测 51F 四样本 109.519/113.865/111.270/128.635 全部落在 [105,135); 旧污染样本 max=139.04 超出上界, 佐证其不可信"
+ },
+ "range": {
+  "_uniform": true,
+  "_samples": 4,
+  "Normal": [
+   105,
+   135
+  ],
+  "Enchant": [
+   105,
+   135
+  ],
+  "Treasure": [
+   105,
+   135
+  ],
+  "RareEnemy": [
+   105,
+   135
+  ],
+  "Gold": [
+   105,
+   135
+  ],
+  "_note": "UnityEngine.Random.Range(float,float) 语义为 [min, max): 取不到 135 本身"
+ },
+ "floor_min_supply": {
+  "Gold": 5,
+  "MonsterHouse": null,
+  "Boss": 0,
+  "_note": "Gold=保底 5 场(DefineValue 120000295 EXTERMINATION_THRESHOLD): 金怪层 BattleClearCount>=5 后每场战斗结束以 EXTERMINATION_RATE=50%(120000296, DomainRandom.Range(16,0,10000)<5000)概率判定\"层内没怪\"并关闭暗雷(isExterminated), 到下一层重置 ⇒ 金怪层遇敌=下限5/期望约6/无硬上限; MonsterHouse 供给=n_symbols(明雷点位数, 逐图 6~8); Normal/Treasure/Enchant 暗雷走距驱动无上限"
+ },
+ "mh_exit_rule": "reroll",
+ "r4": null,
+ "overshoot": {
+  "per_gate": 0,
+  "entry": 0,
+  "_note": "auto 过冲修正(走距口径). 经 52F 全程实测检验: L_main 准确(JEE01_Normal_012: L_main=468, 实测467.6, 比值1.00), 故此二参数维持 0 不启用。51F 的 +43.7 差异归因于当时打了一只明雷产生的往返走位(可选行为, 不计入 L_main)。 【2026-09-10 多层实测】52F/53F/56F 中间层比值 0.99~1.03 证明 L_main 准确; 唯一异常为入场层 51F(1.149, +43.7) ⇒ 新增 entry_layer(仅入场层额外走位), 默认 0 待标定。 per_gate/entry 经数据否定, 维持 0。",
+  "_evidence": "51F JEE01_Normal_010: 6块/5转场, L_main=294, 实测337.7, 差43.7 → 模型A per_gate≈8.74; 模型B entry≈14.1 + per_gate≈7.39 (单样本不可区分)",
+  "_calibration_todo": "需 ≥3 张不同转场数(n_gates)的图实测, 拟合 差 = entry + n_gates×per_gate",
+  "_verdict": "rejected: 转场过冲模型被 52F 数据否定(转场更多但偏差为0)",
+  "entry_layer": 0
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "Normal": {
+  "type": "Normal",
+  "forkEventTexts": [
+   "沿路直行",
+   "朝普通的道路前進"
+  ],
+  "transitionText": null
+ },
+ "Treasure": {
+  "type": "Treasure",
+  "forkEventTexts": [
+   "選擇能看見閃耀光芒的道路",
+   "選擇似乎有稀有物品的道路"
+  ],
+  "transitionText": "道具大量出現中！"
+ },
+ "RareEnemy": {
+  "type": "RareEnemy",
+  "forkEventTexts": [
+   "選擇能看見閃耀光芒的道路",
+   "選擇似乎有什麼聲音的道路"
+  ],
+  "transitionText": "到處都是GoldHopper!"
+ },
+ "Enchant": {
+  "type": "Enchant",
+  "forkEventTexts": [
+   "選擇似乎能變強的道路",
+   "選擇似乎有稀有物品的道路"
+  ],
+  "transitionText": "可獲得強力的附加效果卡！"
+ },
+ "MonsterHouse": {
+  "type": "MonsterHouse",
+  "forkEventTexts": [
+   "選擇有可疑聲音的道路",
+   "選擇似乎有什麼聲音的道路"
+  ],
+  "transitionText": "有許多危險的星癌體棲息！"
+ },
+ "Boss": {
+  "type": "Boss",
+  "forkEventTexts": [],
+  "transitionText": null
+ }
+}

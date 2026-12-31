@@ -1,0 +1,4013 @@
+{
+ "JEE01_Normal_001": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "n_chunks": 6,
+  "L_main": 184.0,
+  "L_detour_all": 0.0,
+  "L_full": 184.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 1
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "n_gates": 3,
+  "n_chunks_path": 4,
+  "L_main_prev_p431": 184.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "L_measured": 186.148,
+  "L_measured_n": 4,
+  "L_measured_samples": [
+   186.147,
+   186.105,
+   186.148,
+   186.192
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_222952",
+    "floor": 53,
+    "L": 186.147,
+    "n_jumps": 1,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 51,
+    "L": 186.105,
+    "n_jumps": 1,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06"
+    ]
+   },
+   {
+    "session": "watch_20260912_095854",
+    "floor": 53,
+    "L": 186.148,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06"
+    ]
+   },
+   {
+    "session": "watch_20260912_095854",
+    "floor": 57,
+    "L": 186.192,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_002": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "n_chunks": 7,
+  "L_main": 283.0,
+  "L_detour_all": 128.0,
+  "L_full": 411.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 283.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "L_measured": 282.888,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   282.888
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_144600",
+    "floor": 52,
+    "L": 282.888,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area07"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_003": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "n_chunks": 7,
+  "L_main": 210.0,
+  "L_detour_all": 74.0,
+  "L_full": 284.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 210.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "L_measured": 211.035,
+  "L_measured_n": 4,
+  "L_measured_samples": [
+   211.046,
+   211.016,
+   210.999,
+   211.081
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_222952",
+    "floor": 51,
+    "L": 211.046,
+    "n_jumps": 1,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 52,
+    "L": 211.016,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area07"
+    ]
+   },
+   {
+    "session": "watch_20260912_150155",
+    "floor": 54,
+    "L": 210.999,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area07"
+    ]
+   },
+   {
+    "session": "watch_20260912_150155",
+    "floor": 51,
+    "L": 211.081,
+    "n_jumps": 1,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area07"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_004": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area05",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05"
+  ],
+  "n_chunks": 6,
+  "L_main": 266.0,
+  "L_detour_all": 0.0,
+  "L_full": 266.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 266.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05"
+  ],
+  "L_measured": 265.881,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   265.881
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_150155",
+    "floor": 53,
+    "L": 265.881,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_005": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "n_chunks": 6,
+  "L_main": 183.0,
+  "L_detour_all": 0.0,
+  "L_full": 183.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 1
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "n_gates": 3,
+  "n_chunks_path": 4,
+  "L_main_prev_p431": 183.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "L_measured": 185.183,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   185.167,
+   185.198
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_222952",
+    "floor": 52,
+    "L": 185.167,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 53,
+    "L": 185.198,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_006": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area08",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area08"
+  ],
+  "n_chunks": 9,
+  "L_main": 274.0,
+  "L_detour_all": 128.0,
+  "L_full": 402.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 274.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area08"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 1
+ },
+ "JEE01_Normal_007": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area10",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area10"
+  ],
+  "n_chunks": 10,
+  "L_main": 351.08,
+  "L_detour_all": 0.0,
+  "L_full": 351.08,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 6,
+  "n_chunks_path": 7,
+  "L_main_prev_p431": 351.08,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area10"
+  ],
+  "L_measured": 352.054,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   352.054
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_223051",
+    "floor": 52,
+    "L": 352.054,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area07",
+     "Area08",
+     "Area10",
+     "Area01"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_008": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area10",
+  "main_path": [
+   "Area01",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area10"
+  ],
+  "n_chunks": 10,
+  "L_main": 247.0,
+  "L_detour_all": 256.0,
+  "L_full": 503.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 247.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area10"
+  ],
+  "L_measured": 247.985,
+  "L_measured_n": 4,
+  "L_measured_samples": [
+   248.0,
+   247.958,
+   248.025,
+   247.956
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_130231",
+    "floor": 54,
+    "L": 248.0,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area10"
+    ]
+   },
+   {
+    "session": "watch_20260911_130231",
+    "floor": 56,
+    "L": 247.958,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area10"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 57,
+    "L": 248.025,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area10"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 56,
+    "L": 247.956,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area10"
+    ]
+   }
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_009": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area11",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11"
+  ],
+  "n_chunks": 11,
+  "L_main": 453.93,
+  "L_detour_all": 0.0,
+  "L_full": 453.93,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 395.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11"
+  ],
+  "L_measured": 454.828,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   454.828
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_095854",
+    "floor": 52,
+    "L": 454.828,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_010": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area08",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area07",
+   "Area08"
+  ],
+  "n_chunks": 8,
+  "L_main": 294.0,
+  "L_detour_all": 202.0,
+  "L_full": 496.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 274.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area07",
+   "Area08"
+  ],
+  "L_measured": 294.982,
+  "L_measured_n": 3,
+  "L_measured_samples": [
+   294.977,
+   295.024,
+   294.946
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_130231",
+    "floor": 52,
+    "L": 294.977,
+    "n_jumps": 2,
+    "sym_discarded": 60.717,
+    "sym_walk": 15.803,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area07",
+     "Area08"
+    ]
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 56,
+    "L": 295.024,
+    "n_jumps": 2,
+    "sym_discarded": 92.206,
+    "sym_walk": 15.724,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area07",
+     "Area08"
+    ]
+   },
+   {
+    "session": "watch_20260912_150155",
+    "floor": 53,
+    "L": 294.946,
+    "n_jumps": 3,
+    "sym_discarded": 87.348,
+    "sym_walk": 15.727,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area07",
+     "Area08"
+    ]
+   }
+  ],
+  "L_main_geometric": 294.0,
+  "L_main_from": "observed_route",
+  "main_path_observed": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area07",
+   "Area08"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 1
+ },
+ "JEE01_Normal_011": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area10",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area10"
+  ],
+  "n_chunks": 10,
+  "L_main": 422.0,
+  "L_detour_all": 0.0,
+  "L_full": 422.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 7,
+  "n_chunks_path": 8,
+  "L_main_prev_p431": 422.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area10"
+  ],
+  "L_measured": 422.955,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   422.955
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_223051",
+    "floor": 54,
+    "L": 422.955,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area05",
+     "Area06",
+     "Area07",
+     "Area08",
+     "Area10"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_012": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area11",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11"
+  ],
+  "n_chunks": 11,
+  "L_main": 468.0,
+  "L_detour_all": 0.0,
+  "L_full": 468.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 468.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11"
+  ],
+  "L_measured": 467.74,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   467.576,
+   467.905
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_212727",
+    "floor": 52,
+    "L": 467.576,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 54,
+    "L": 467.905,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area07",
+     "Area08",
+     "Area09",
+     "Area11"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_013": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area11",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11"
+  ],
+  "n_chunks": 11,
+  "L_main": 395.0,
+  "L_detour_all": 74.0,
+  "L_full": 469.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 7,
+  "n_chunks_path": 8,
+  "L_main_prev_p431": 394.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11"
+  ],
+  "L_measured": 397.04,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   397.04
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 52,
+    "L": 397.04,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area05",
+     "Area06",
+     "Area07",
+     "Area08",
+     "Area09",
+     "Area11"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_main_geometric": 395.0,
+  "L_main_from": "observed_route",
+  "main_path_observed": [
+   "Area01",
+   "Area02",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_014": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area10",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area07",
+   "Area08",
+   "Area10"
+  ],
+  "n_chunks": 10,
+  "L_main": 348.0,
+  "L_detour_all": 74.0,
+  "L_full": 422.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 348.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area07",
+   "Area08",
+   "Area10"
+  ],
+  "L_measured": 348.935,
+  "L_measured_n": 4,
+  "L_measured_samples": [
+   349.052,
+   348.723,
+   348.913,
+   349.054
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_223051",
+    "floor": 53,
+    "L": 349.052,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area07",
+     "Area08",
+     "Area10"
+    ]
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 56,
+    "L": 348.723,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area07",
+     "Area08",
+     "Area10",
+     "Area01"
+    ]
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 58,
+    "L": 348.913,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area07",
+     "Area08",
+     "Area10"
+    ]
+   },
+   {
+    "session": "watch_20260912_144600",
+    "floor": 57,
+    "L": 349.054,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area07",
+     "Area08",
+     "Area10"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_015": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area11",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area11"
+  ],
+  "n_chunks": 11,
+  "L_main": 335.81,
+  "L_detour_all": 0.0,
+  "L_full": 335.81,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 6,
+  "n_chunks_path": 7,
+  "L_main_prev_p431": 335.81,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area11"
+  ],
+  "L_measured": 339.072,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   339.072
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 51,
+    "L": 339.072,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area06",
+     "Area07",
+     "Area08",
+     "Area11"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_016": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area09",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area09"
+  ],
+  "n_chunks": 9,
+  "L_main": 293.0,
+  "L_detour_all": 330.0,
+  "L_full": 623.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 3,
+    "max": 5
+   },
+   "placeholder_B": {
+    "min": 2,
+    "max": 5
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 293.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area09"
+  ],
+  "L_measured": 292.934,
+  "L_measured_n": 3,
+  "L_measured_samples": [
+   292.935,
+   292.92,
+   292.946
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_223051",
+    "floor": 56,
+    "L": 292.935,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area06",
+     "Area07",
+     "Area08",
+     "Area09"
+    ]
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 52,
+    "L": 292.92,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area06",
+     "Area07",
+     "Area08",
+     "Area09"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 54,
+    "L": 292.946,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area06",
+     "Area07",
+     "Area08",
+     "Area09"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_017": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area12",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area09",
+   "Area10",
+   "Area11",
+   "Area12"
+  ],
+  "n_chunks": 12,
+  "L_main": 444.16,
+  "L_detour_all": 0.0,
+  "L_full": 444.16,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 9,
+  "n_chunks_path": 10,
+  "L_main_prev_p431": 444.16,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area09",
+   "Area10",
+   "Area11",
+   "Area12"
+  ],
+  "L_measured": 446.308,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   446.308
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_095854",
+    "floor": 51,
+    "L": 446.308,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area07",
+     "Area09",
+     "Area10",
+     "Area11",
+     "Area12"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_018": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area11",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area09",
+   "Area10",
+   "Area11"
+  ],
+  "n_chunks": 11,
+  "L_main": 432.0,
+  "L_detour_all": 74.0,
+  "L_full": 506.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 430.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area05",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area09",
+   "Area10",
+   "Area11"
+  ],
+  "L_measured": 434.163,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   434.163
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_150155",
+    "floor": 51,
+    "L": 434.163,
+    "n_jumps": 3,
+    "sym_discarded": 19.175,
+    "sym_walk": 15.835,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area06",
+     "Area07",
+     "Area09",
+     "Area10",
+     "Area11"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_main_geometric": 430.0,
+  "L_main_from": "observed_route",
+  "main_path_observed": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area09",
+   "Area10",
+   "Area11"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 1
+ },
+ "JEE01_Normal_019": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area12",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area05",
+   "Area06",
+   "Area09",
+   "Area12"
+  ],
+  "n_chunks": 12,
+  "L_main": 220.0,
+  "L_detour_all": 660.0,
+  "L_full": 880.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 5,
+    "max": 8
+   },
+   "placeholder_B": {
+    "min": 3,
+    "max": 7
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 220.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area11",
+   "Area10",
+   "Area12"
+  ],
+  "L_measured": 221.056,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   221.056
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_150155",
+    "floor": 56,
+    "L": 221.056,
+    "n_jumps": 1,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area05",
+     "Area06",
+     "Area09",
+     "Area12"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_main_geometric": 257.0,
+  "L_main_from": "lex_rule",
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_020": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area13",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area13"
+  ],
+  "n_chunks": 13,
+  "L_main": 506.0,
+  "L_detour_all": 74.0,
+  "L_full": 580.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 3,
+    "max": 5
+   },
+   "placeholder_B": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "n_gates": 10,
+  "n_chunks_path": 11,
+  "L_main_prev_p431": 504.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area13"
+  ],
+  "L_measured": 507.829,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   507.829
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_150155",
+    "floor": 52,
+    "L": 507.829,
+    "n_jumps": 5,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area07",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_main_geometric": 504.0,
+  "L_main_from": "observed_route",
+  "main_path_observed": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area13"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_021": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area14",
+  "main_path": [
+   "Area01",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area09",
+   "Area10",
+   "Area12",
+   "Area14"
+  ],
+  "n_chunks": 14,
+  "L_main": 374.0,
+  "L_detour_all": 0.0,
+  "L_full": 374.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 374.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area09",
+   "Area10",
+   "Area12",
+   "Area14"
+  ],
+  "L_measured": 373.259,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   373.259
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_160819",
+    "floor": 56,
+    "L": 373.259,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area03",
+     "Area04",
+     "Area06",
+     "Area07",
+     "Area09",
+     "Area10",
+     "Area12",
+     "Area14"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_022": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area16",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area13",
+   "Area15",
+   "Area16"
+  ],
+  "n_chunks": 16,
+  "L_main": 589.08,
+  "L_detour_all": 0.0,
+  "L_full": 589.08,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 3,
+    "max": 5
+   },
+   "placeholder_B": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "n_gates": 12,
+  "n_chunks_path": 13,
+  "L_main_prev_p431": 589.08,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area13",
+   "Area15",
+   "Area16"
+  ],
+  "L_measured": 591.938,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   593.246,
+   590.629
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_144600",
+    "floor": 51,
+    "L": 593.246,
+    "n_jumps": 5,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area15",
+     "Area16"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 54,
+    "L": 590.629,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area15",
+     "Area16"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_023": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area13",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area10",
+   "Area12",
+   "Area13"
+  ],
+  "n_chunks": 13,
+  "L_main": 449.0,
+  "L_detour_all": 0.0,
+  "L_full": 449.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 449.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area08",
+   "Area10",
+   "Area12",
+   "Area13"
+  ],
+  "L_measured": 452.161,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   452.215,
+   452.107
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_214140",
+    "floor": 56,
+    "L": 452.215,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 53,
+    "L": 452.107,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area07",
+     "Area08",
+     "Area10",
+     "Area12",
+     "Area13"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_024": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area15",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area11",
+   "Area12",
+   "Area13",
+   "Area15"
+  ],
+  "n_chunks": 15,
+  "L_main": 477.0,
+  "L_detour_all": 202.0,
+  "L_full": 679.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 3,
+    "max": 6
+   },
+   "placeholder_B": {
+    "min": 2,
+    "max": 5
+   }
+  },
+  "n_gates": 9,
+  "n_chunks_path": 10,
+  "L_main_prev_p431": 477.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area08",
+   "Area11",
+   "Area12",
+   "Area13",
+   "Area15"
+  ],
+  "L_measured": 478.383,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   478.383
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_130231",
+    "floor": 51,
+    "L": 478.383,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area07",
+     "Area08",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area15"
+    ]
+   }
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_025": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area16",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area05",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area11",
+   "Area13",
+   "Area14",
+   "Area16"
+  ],
+  "n_chunks": 16,
+  "L_main": 476.0,
+  "L_detour_all": 256.0,
+  "L_full": 732.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 4,
+    "max": 6
+   },
+   "placeholder_B": {
+    "min": 3,
+    "max": 6
+   }
+  },
+  "n_gates": 9,
+  "n_chunks_path": 10,
+  "L_main_prev_p431": 476.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area03",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area11",
+   "Area13",
+   "Area14",
+   "Area16"
+  ],
+  "L_measured": 476.927,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   476.918,
+   476.936
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 54,
+    "L": 476.918,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area05",
+     "Area08",
+     "Area09",
+     "Area10",
+     "Area11",
+     "Area13",
+     "Area14",
+     "Area16"
+    ]
+   },
+   {
+    "session": "watch_20260912_095854",
+    "floor": 54,
+    "L": 476.936,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area05",
+     "Area08",
+     "Area09",
+     "Area10",
+     "Area11",
+     "Area13",
+     "Area14",
+     "Area16"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_main_geometric": 476.0,
+  "L_main_from": "observed_route",
+  "main_path_observed": [
+   "Area01",
+   "Area02",
+   "Area05",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area11",
+   "Area13",
+   "Area14",
+   "Area16"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_026": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area17",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area13",
+   "Area14",
+   "Area17"
+  ],
+  "n_chunks": 17,
+  "L_main": 430.0,
+  "L_detour_all": 0.0,
+  "L_full": 430.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 10,
+  "n_chunks_path": 11,
+  "L_main_prev_p431": 430.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area13",
+   "Area14",
+   "Area17"
+  ],
+  "L_measured": 433.906,
+  "L_measured_n": 5,
+  "L_measured_samples": [
+   433.276,
+   433.722,
+   434.174,
+   434.284,
+   434.075
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_223051",
+    "floor": 51,
+    "L": 433.276,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area14",
+     "Area17"
+    ]
+   },
+   {
+    "session": "watch_20260912_144600",
+    "floor": 54,
+    "L": 433.722,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area14",
+     "Area17"
+    ]
+   },
+   {
+    "session": "watch_20260912_150155",
+    "floor": 57,
+    "L": 434.174,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area14",
+     "Area17"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 51,
+    "L": 434.284,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area14",
+     "Area17"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 53,
+    "L": 434.075,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area13",
+     "Area14",
+     "Area17"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_027": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area15",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area15"
+  ],
+  "n_chunks": 15,
+  "L_main": 410.0,
+  "L_detour_all": 0.0,
+  "L_full": 410.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 410.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area15"
+  ],
+  "L_measured": 413.251,
+  "L_measured_n": 3,
+  "L_measured_samples": [
+   413.375,
+   413.189,
+   413.19
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_130231",
+    "floor": 57,
+    "L": 413.375,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area15"
+    ]
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 53,
+    "L": 413.189,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area15"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 52,
+    "L": 413.19,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area15"
+    ]
+   }
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_028": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area14",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area10",
+   "Area11",
+   "Area13",
+   "Area14"
+  ],
+  "n_chunks": 14,
+  "L_main": 475.0,
+  "L_detour_all": 256.0,
+  "L_full": 731.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 4,
+    "max": 6
+   },
+   "placeholder_B": {
+    "min": 3,
+    "max": 6
+   }
+  },
+  "n_gates": 9,
+  "n_chunks_path": 10,
+  "L_main_prev_p431": 475.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area10",
+   "Area11",
+   "Area13",
+   "Area14"
+  ],
+  "L_measured": 474.78,
+  "L_measured_n": 4,
+  "L_measured_samples": [
+   474.758,
+   474.692,
+   474.767,
+   474.904
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 54,
+    "L": 474.758,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area07",
+     "Area10",
+     "Area11",
+     "Area13",
+     "Area14"
+    ]
+   },
+   {
+    "session": "watch_20260912_000258",
+    "floor": 57,
+    "L": 474.692,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area07",
+     "Area10",
+     "Area11",
+     "Area13",
+     "Area14"
+    ]
+   },
+   {
+    "session": "watch_20260912_144600",
+    "floor": 53,
+    "L": 474.767,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area07",
+     "Area10",
+     "Area11",
+     "Area13",
+     "Area14"
+    ]
+   },
+   {
+    "session": "watch_20260912_150155",
+    "floor": 52,
+    "L": 474.904,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area07",
+     "Area10",
+     "Area11",
+     "Area13",
+     "Area14"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_029": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area19",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area10",
+   "Area11",
+   "Area12",
+   "Area14",
+   "Area16",
+   "Area17",
+   "Area19"
+  ],
+  "n_chunks": 19,
+  "L_main": 503.0,
+  "L_detour_all": 256.0,
+  "L_full": 759.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 4,
+    "max": 7
+   },
+   "placeholder_B": {
+    "min": 3,
+    "max": 6
+   }
+  },
+  "n_gates": 10,
+  "n_chunks_path": 11,
+  "L_main_prev_p431": 503.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area10",
+   "Area11",
+   "Area12",
+   "Area14",
+   "Area16",
+   "Area17",
+   "Area19"
+  ],
+  "L_measured": 503.936,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   503.936
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_222952",
+    "floor": 54,
+    "L": 503.936,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE01_Normal_030": {
+  "type": "Normal",
+  "entry": "Area01",
+  "exit": "Area20",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area14",
+   "Area15",
+   "Area17",
+   "Area19",
+   "Area20"
+  ],
+  "n_chunks": 20,
+  "L_main": 558.0,
+  "L_detour_all": 458.0,
+  "L_full": 1016.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 6,
+    "max": 9
+   },
+   "placeholder_B": {
+    "min": 4,
+    "max": 8
+   }
+  },
+  "n_gates": 12,
+  "n_chunks_path": 13,
+  "L_main_prev_p431": 558.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06",
+   "Area07",
+   "Area09",
+   "Area11",
+   "Area12",
+   "Area14",
+   "Area15",
+   "Area17",
+   "Area19",
+   "Area20"
+  ],
+  "L_measured": 563.37,
+  "L_measured_n": 3,
+  "L_measured_samples": [
+   563.345,
+   563.406,
+   563.358
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "L_measured_detail": [
+   {
+    "session": "watch_20260911_130231",
+    "floor": 53,
+    "L": 563.345,
+    "n_jumps": 5,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area07",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area14",
+     "Area15",
+     "Area17",
+     "Area19",
+     "Area20"
+    ]
+   },
+   {
+    "session": "watch_20260912_095854",
+    "floor": 56,
+    "L": 563.406,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area07",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area14",
+     "Area15",
+     "Area17",
+     "Area19",
+     "Area20"
+    ]
+   },
+   {
+    "session": "watch_20260912_150155",
+    "floor": 54,
+    "L": 563.358,
+    "n_jumps": 5,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area06",
+     "Area07",
+     "Area09",
+     "Area11",
+     "Area12",
+     "Area14",
+     "Area15",
+     "Area17",
+     "Area19",
+     "Area20"
+    ]
+   }
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE02_Boss_001": {
+  "type": "Boss",
+  "entry": "Area01",
+  "exit": "Area01",
+  "main_path": [
+   "Area01"
+  ],
+  "n_chunks": 1,
+  "L_main": 177.37,
+  "L_detour_all": 0.0,
+  "L_full": 177.37,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 1
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "n_gates": 0,
+  "n_chunks_path": 1,
+  "L_main_prev_p431": 177.37,
+  "L_old_main_path": [
+   "Area01"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 1
+ },
+ "JEE03_Treasure_001": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area07",
+   "Area08",
+   "Area06"
+  ],
+  "n_chunks": 8,
+  "L_main": 258.0,
+  "L_detour_all": 0.0,
+  "L_full": 258.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 258.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area07",
+   "Area08",
+   "Area06"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_002": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "n_chunks": 7,
+  "L_main": 283.0,
+  "L_detour_all": 128.0,
+  "L_full": 411.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 283.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_003": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "n_chunks": 6,
+  "L_main": 182.0,
+  "L_detour_all": 271.6,
+  "L_full": 453.6,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 3,
+  "n_chunks_path": 4,
+  "L_main_prev_p431": 182.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_004": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area10",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area09",
+   "Area10"
+  ],
+  "n_chunks": 10,
+  "L_main": 404.0,
+  "L_detour_all": 0.0,
+  "L_full": 404.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 7,
+  "n_chunks_path": 8,
+  "L_main_prev_p431": 404.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area07",
+   "Area09",
+   "Area10"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_005": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area09",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area09"
+  ],
+  "n_chunks": 9,
+  "L_main": 389.01,
+  "L_detour_all": 142.9,
+  "L_full": 531.91,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 5
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  "n_gates": 6,
+  "n_chunks_path": 7,
+  "L_main_prev_p431": 389.01,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area09"
+  ],
+  "L_measured": 390.002,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   390.002
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 58,
+    "L": 390.002,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area09"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_006": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area16",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area08",
+   "Area15",
+   "Area16"
+  ],
+  "n_chunks": 16,
+  "L_main": 431.0,
+  "L_detour_all": 478.0,
+  "L_full": 909.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 5,
+    "max": 8
+   },
+   "placeholder_B": {
+    "min": 4,
+    "max": 7
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 431.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area09",
+   "Area10",
+   "Area12",
+   "Area13",
+   "Area14",
+   "Area15",
+   "Area16"
+  ],
+  "L_main_geometric": 431.0,
+  "L_main_from": "lex_rule",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_007": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area11",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area11"
+  ],
+  "n_chunks": 11,
+  "L_main": 432.0,
+  "L_detour_all": 0.0,
+  "L_full": 432.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 432.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area11"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_008": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area10",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area10"
+  ],
+  "n_chunks": 10,
+  "L_main": 356.0,
+  "L_detour_all": 256.0,
+  "L_full": 612.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 3,
+    "max": 5
+   },
+   "placeholder_B": {
+    "min": 2,
+    "max": 5
+   }
+  },
+  "n_gates": 6,
+  "n_chunks_path": 7,
+  "L_main_prev_p431": 292.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area06",
+   "Area07",
+   "Area10"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE03_Treasure_009": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area11",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area08",
+   "Area12",
+   "Area10",
+   "Area11"
+  ],
+  "n_chunks": 14,
+  "L_main": 332.0,
+  "L_detour_all": 552.0,
+  "L_full": 884.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 5,
+    "max": 8
+   },
+   "placeholder_B": {
+    "min": 3,
+    "max": 7
+   }
+  },
+  "n_gates": 7,
+  "n_chunks_path": 8,
+  "L_main_prev_p431": 332.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area08",
+   "Area12",
+   "Area10",
+   "Area11"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 2
+ },
+ "JEE03_Treasure_010": {
+  "type": "Treasure",
+  "entry": "Area01",
+  "exit": "Area12",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area11",
+   "Area12"
+  ],
+  "n_chunks": 12,
+  "L_main": 337.81,
+  "L_detour_all": 493.6,
+  "L_full": 831.41,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 4,
+    "max": 7
+   },
+   "placeholder_B": {
+    "min": 3,
+    "max": 6
+   }
+  },
+  "n_gates": 6,
+  "n_chunks_path": 7,
+  "L_main_prev_p431": 337.81,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area11",
+   "Area12"
+  ],
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE04_Gold_001": {
+  "type": "RareEnemy",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06"
+  ],
+  "n_chunks": 6,
+  "L_main": 293.0,
+  "L_detour_all": 0.0,
+  "L_full": 293.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 293.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06"
+  ],
+  "L_measured": 292.952,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   292.952
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_150155",
+    "floor": 57,
+    "L": 292.952,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area06"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE04_Gold_002": {
+  "type": "RareEnemy",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area07"
+  ],
+  "n_chunks": 7,
+  "L_main": 283.0,
+  "L_detour_all": 0.0,
+  "L_full": 283.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 6,
+  "n_chunks_path": 7,
+  "L_main_prev_p431": 283.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area07"
+  ],
+  "L_measured": 284.068,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   284.018,
+   284.118
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_214140",
+    "floor": 53,
+    "L": 284.018,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   },
+   {
+    "session": "watch_20260912_150155",
+    "floor": 56,
+    "L": 284.118,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area05",
+     "Area06",
+     "Area07"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE04_Gold_003": {
+  "type": "RareEnemy",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area07"
+  ],
+  "n_chunks": 7,
+  "L_main": 256.0,
+  "L_detour_all": 74.0,
+  "L_full": 330.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 256.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area07"
+  ],
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE04_Gold_004": {
+  "type": "RareEnemy",
+  "entry": "Area01",
+  "exit": "Area05",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05"
+  ],
+  "n_chunks": 5,
+  "L_main": 166.0,
+  "L_detour_all": 74.0,
+  "L_full": 240.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 3,
+  "n_chunks_path": 4,
+  "L_main_prev_p431": 164.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05"
+  ],
+  "L_main_geometric": 164.0,
+  "L_main_from": "lex_rule",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE04_Gold_005": {
+  "type": "RareEnemy",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area03",
+   "Area04",
+   "Area06"
+  ],
+  "n_chunks": 6,
+  "L_main": 220.0,
+  "L_detour_all": 128.0,
+  "L_full": 348.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 3,
+  "n_chunks_path": 4,
+  "L_main_prev_p431": 220.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area03",
+   "Area04",
+   "Area06"
+  ],
+  "L_measured": 221.002,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   221.002
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 51,
+    "L": 221.002,
+    "n_jumps": 1,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area03",
+     "Area04",
+     "Area06"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE05_Enchant_001": {
+  "type": "Enchant",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area07",
+   "Area06"
+  ],
+  "n_chunks": 7,
+  "L_main": 230.0,
+  "L_detour_all": 0.0,
+  "L_full": 230.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 230.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area07",
+   "Area06"
+  ],
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE05_Enchant_002": {
+  "type": "Enchant",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area08",
+   "Area09",
+   "Area07"
+  ],
+  "n_chunks": 10,
+  "L_main": 356.0,
+  "L_detour_all": 128.0,
+  "L_full": 484.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 4
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  "n_gates": 6,
+  "n_chunks_path": 7,
+  "L_main_prev_p431": 356.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area08",
+   "Area09",
+   "Area07"
+  ],
+  "L_measured": 356.987,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   356.972,
+   357.003
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 57,
+    "L": 356.972,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area08",
+     "Area09",
+     "Area07"
+    ]
+   },
+   {
+    "session": "watch_20260912_160819",
+    "floor": 51,
+    "L": 357.003,
+    "n_jumps": 2,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area08",
+     "Area09",
+     "Area07"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE05_Enchant_003": {
+  "type": "Enchant",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "n_chunks": 9,
+  "L_main": 210.0,
+  "L_detour_all": 202.0,
+  "L_full": 412.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 210.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area07"
+  ],
+  "L_measured": 211.065,
+  "L_measured_n": 1,
+  "L_measured_samples": [
+   211.065
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260912_000258",
+    "floor": 56,
+    "L": 211.065,
+    "n_jumps": 1,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area04",
+     "Area05",
+     "Area07"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 2,
+  "n_symbols_on_path": 0
+ },
+ "JEE05_Enchant_004": {
+  "type": "Enchant",
+  "entry": "Area01",
+  "exit": "Area05",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area05"
+  ],
+  "n_chunks": 10,
+  "L_main": 431.0,
+  "L_detour_all": 128.0,
+  "L_full": 559.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 5
+   },
+   "placeholder_B": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "n_gates": 8,
+  "n_chunks_path": 9,
+  "L_main_prev_p431": 431.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area08",
+   "Area09",
+   "Area10",
+   "Area05"
+  ],
+  "L_measured": 430.864,
+  "L_measured_n": 2,
+  "L_measured_samples": [
+   430.848,
+   430.879
+  ],
+  "L_measured_detail": [
+   {
+    "session": "watch_20260910_222952",
+    "floor": 57,
+    "L": 430.848,
+    "n_jumps": 4,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": []
+   },
+   {
+    "session": "watch_20260911_223051",
+    "floor": 57,
+    "L": 430.879,
+    "n_jumps": 3,
+    "sym_discarded": 0.0,
+    "sym_walk": 0.0,
+    "area_seq": [
+     "Area01",
+     "Area02",
+     "Area03",
+     "Area04",
+     "Area06",
+     "Area08",
+     "Area09",
+     "Area10",
+     "Area05"
+    ]
+   }
+  ],
+  "L_measured_note": "calib_collect.analyze 口径（R7 §14）：等价于不变量 W = enc(本层首行) − enc(下一层首行) + Σ(每次重掷后的新读数)；明雷重置残余不计；含 entry_rearm_walk（入层重新武装补回段）",
+  "n_symbols": 0,
+  "n_symbols_on_path": 0
+ },
+ "JEE05_Enchant_005": {
+  "type": "Enchant",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area11",
+   "Area10",
+   "Area06"
+  ],
+  "n_chunks": 11,
+  "L_main": 257.0,
+  "L_detour_all": 276.0,
+  "L_full": 533.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 2,
+    "max": 5
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 257.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area11",
+   "Area10",
+   "Area06"
+  ],
+  "n_symbols": 1,
+  "n_symbols_on_path": 0
+ },
+ "JEE06_Monster_001": {
+  "type": "MonsterHouse",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area04",
+   "Area06"
+  ],
+  "n_chunks": 6,
+  "L_main": 273.0,
+  "L_detour_all": 0.0,
+  "L_full": 273.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 0,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 273.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area04",
+   "Area06"
+  ],
+  "n_symbols": 7,
+  "n_symbols_on_path": 5
+ },
+ "JEE06_Monster_002": {
+  "type": "MonsterHouse",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area07"
+  ],
+  "n_chunks": 7,
+  "L_main": 192.0,
+  "L_detour_all": 202.0,
+  "L_full": 394.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 4,
+  "n_chunks_path": 5,
+  "L_main_prev_p431": 192.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area07"
+  ],
+  "n_symbols": 8,
+  "n_symbols_on_path": 3
+ },
+ "JEE06_Monster_003": {
+  "type": "MonsterHouse",
+  "entry": "Area01",
+  "exit": "Area07",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area05",
+   "Area06",
+   "Area07"
+  ],
+  "n_chunks": 7,
+  "L_main": 294.0,
+  "L_detour_all": 74.0,
+  "L_full": 368.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 292.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area05",
+   "Area06",
+   "Area07"
+  ],
+  "L_main_geometric": 292.0,
+  "L_main_from": "lex_rule",
+  "n_symbols": 7,
+  "n_symbols_on_path": 4
+ },
+ "JEE06_Monster_004": {
+  "type": "MonsterHouse",
+  "entry": "Area01",
+  "exit": "Area05",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area05"
+  ],
+  "n_chunks": 6,
+  "L_main": 293.0,
+  "L_detour_all": 0.0,
+  "L_full": 293.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 2
+   },
+   "placeholder_B": {
+    "min": 0,
+    "max": 2
+   }
+  },
+  "n_gates": 5,
+  "n_chunks_path": 6,
+  "L_main_prev_p431": 293.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area03",
+   "Area04",
+   "Area06",
+   "Area05"
+  ],
+  "n_symbols": 6,
+  "n_symbols_on_path": 5
+ },
+ "JEE06_Monster_005": {
+  "type": "MonsterHouse",
+  "entry": "Area01",
+  "exit": "Area06",
+  "main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "n_chunks": 6,
+  "L_main": 145.0,
+  "L_detour_all": 256.0,
+  "L_full": 401.0,
+  "missing_gate_x": [],
+  "enc_interval": {
+   "placeholder_A": {
+    "min": 1,
+    "max": 3
+   },
+   "placeholder_B": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "n_gates": 3,
+  "n_chunks_path": 4,
+  "L_main_prev_p431": 145.0,
+  "L_old_main_path": [
+   "Area01",
+   "Area02",
+   "Area04",
+   "Area06"
+  ],
+  "n_symbols": 8,
+  "n_symbols_on_path": 3
+ }
+}

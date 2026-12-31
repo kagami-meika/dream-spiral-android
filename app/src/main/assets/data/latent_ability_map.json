@@ -1,0 +1,9440 @@
+{
+ "331000001": {
+  "id": 331000001,
+  "name": "火の心得(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpFire.webp",
+  "effect": "自身の火属性スキル攻撃力を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001400,
+     "label": "Passive.LatentAbility_AttackUp_Fire01",
+     "name": "火の心得(小)",
+     "desc": "自身の火属性スキル攻撃力を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Fire01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Fire"
+       ],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000002": {
+  "id": 331000002,
+  "name": "氷の心得(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpIce.webp",
+  "effect": "自身の氷属性スキル攻撃力を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001403,
+     "label": "Passive.LatentAbility_AttackUp_Ice01",
+     "name": "氷の心得(小)",
+     "desc": "自身の氷属性スキル攻撃力を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Ice01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Ice"
+       ],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000003": {
+  "id": 331000003,
+  "name": "雷の心得(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpThunder.webp",
+  "effect": "自身の雷属性スキル攻撃力を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001406,
+     "label": "Passive.LatentAbility_AttackUp_Thunder01",
+     "name": "雷の心得(小)",
+     "desc": "自身の雷属性スキル攻撃力を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Thunder01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Thunder"
+       ],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000004": {
+  "id": 331000004,
+  "name": "光の心得(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpLight.webp",
+  "effect": "自身の光属性スキル攻撃力を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001409,
+     "label": "Passive.LatentAbility_AttackUp_Light01",
+     "name": "光の心得(小)",
+     "desc": "自身の光属性スキル攻撃力を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Light01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Light"
+       ],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000005": {
+  "id": 331000005,
+  "name": "闇の心得(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpDark.webp",
+  "effect": "自身の闇属性スキル攻撃力を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001412,
+     "label": "Passive.LatentAbility_AttackUp_Dark01",
+     "name": "闇の心得(小)",
+     "desc": "自身の闇属性スキル攻撃力を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Dark01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Dark"
+       ],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000006": {
+  "id": 331000006,
+  "name": "ブレイクポイント(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpDP.webp",
+  "effect": "自身の対DPスキル攻撃力を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001415,
+     "label": "Passive.LatentAbility_AttackUp_Dp01",
+     "name": "ブレイクポイント(小)",
+     "desc": "自身の対DPスキル攻撃力を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Dp01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000007": {
+  "id": 331000007,
+  "name": "アタックポイント(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpHP.webp",
+  "effect": "自身の対HPスキル攻撃力を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001418,
+     "label": "Passive.LatentAbility_AttackUp_Hp01",
+     "name": "アタックポイント(小)",
+     "desc": "自身の対HPスキル攻撃力を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Hp01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000008": {
+  "id": 331000008,
+  "name": "ブラストポイント(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "DamageRateUP.webp",
+  "effect": "自身のスキル攻撃時の破壊率上昇量を常時+5%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001421,
+     "label": "Passive.LatentAbility_DamageRateUp01",
+     "name": "ブラストポイント(小)",
+     "desc": "自身のスキル攻撃時の破壊率上昇量を常時+5%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_DamageRateUp01",
+       "skill_type": "DamageRateUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000009": {
+  "id": 331000009,
+  "name": "平癒(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "BuffRecoveryUP.webp",
+  "effect": "自身がかけるDP回復スキルの効果量+5%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001424,
+     "label": "Passive.LatentAbility_GiveHealUp01",
+     "name": "平癒(小)",
+     "desc": "自身がかけるDP回復スキルの効果量+5%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveHealUp01",
+       "skill_type": "GiveHealUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000010": {
+  "id": 331000010,
+  "name": "衰微(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "GiveDebuffUp.webp",
+  "effect": "自身がかける防御力ダウンの効果量+5%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001427,
+     "label": "Passive.LatentAbility_GiveDefenseDebuffUp01",
+     "name": "衰微(小)",
+     "desc": "自身がかける防御力ダウンの効果量+5%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveDefenseDebuffUp01",
+       "skill_type": "GiveDefenseDebuffUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000011": {
+  "id": 331000011,
+  "name": "聡明(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUp.webp",
+  "effect": "自身がかけるスキル攻撃力アップの効果量+5%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001430,
+     "label": "Passive.LatentAbility_GiveAttackBuffUp01",
+     "name": "聡明(小)",
+     "desc": "自身がかけるスキル攻撃力アップの効果量+5%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveAttackBuffUp01",
+       "skill_type": "GiveAttackBuffUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000012": {
+  "id": 331000012,
+  "name": "剛気(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackUp.webp",
+  "effect": "オーバードライブ中 自身のスキル攻撃力+5%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001433,
+     "label": "Passive.LatentAbility_OverDrive_AttackUp01",
+     "name": "剛気(小)",
+     "desc": "オーバードライブ中 自身のスキル攻撃力+5%",
+     "info": "",
+     "timing": "OnOverdriveStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_OverDrive_AttackUp01",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "OverDriveEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000013": {
+  "id": 331000013,
+  "name": "昂奮(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackUp.webp",
+  "effect": "行動開始時 自身のトークン1つにつき 自身の攻撃力+1%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001436,
+     "label": "Passive.LatentAbility_AttackUpPerToken01",
+     "name": "昂奮(小)",
+     "desc": "行動開始時 自身のトークン1つにつき 自身の攻撃力+1%",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUpPerToken01",
+       "skill_type": "AttackUpPerToken",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.01,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000014": {
+  "id": 331000014,
+  "name": "昂然(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "DamageRateUP.webp",
+  "effect": "行動開始時 自身のトークン1つにつき 自身の破壊率上昇量+1%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001439,
+     "label": "Passive.LatentAbility_DamageRateUpPerToken01",
+     "name": "昂然(小)",
+     "desc": "行動開始時 自身のトークン1つにつき 自身の破壊率上昇量+1%",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_DamageRateUpPerToken01",
+       "skill_type": "DamageRateUpPerToken",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.01,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000015": {
+  "id": 331000015,
+  "name": "後方待機(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "ターン開始時 後衛にいると 自身のDP+3%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001442,
+     "label": "Passive.LatentAbility_HealDpRate01",
+     "name": "後方待機(小)",
+     "desc": "ターン開始時 後衛にいると 自身のDP+3%",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsFront()==0",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_HealDpRate01",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.03,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000016": {
+  "id": 331000016,
+  "name": "一呼吸(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "バトル勝利時 自身のDP+5%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001445,
+     "label": "Passive.LatentAbility_HealDpRate04",
+     "name": "一呼吸(小)",
+     "desc": "バトル勝利時 自身のDP+5%",
+     "info": "",
+     "timing": "OnBattleWin",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_HealDpRate04",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000017": {
+  "id": 331000017,
+  "name": "泰然自若(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "バトル開始時 敵が2体以上いると\n自身のDP+10%(120%まで上限突破可)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001448,
+     "label": "Passive.LatentAbility_Condition_HealDpRate01",
+     "name": "泰然自若(小)",
+     "desc": "バトル開始時 敵が2体以上いると\n自身のDP+10%(120%まで上限突破可)",
+     "info": "",
+     "timing": "OnBattleStart",
+     "condition": "CountBC(IsPlayer()==0&&IsDead()==0)>=2",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Condition_HealDpRate01",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        1.2,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000018": {
+  "id": 331000018,
+  "name": "休息上手(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "BuffRecoveryUP.webp",
+  "effect": "行動開始時 後衛にいると 自身が受ける\nDP回復スキルの効果量+10%(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001451,
+     "label": "Passive.LatentAbility_GiveHealUp04",
+     "name": "休息上手(小)",
+     "desc": "行動開始時 後衛にいると 自身が受ける\nDP回復スキルの効果量+10%(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "IsFront()==0",
+     "activ_rate": 0,
+     "effect": "",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveHealUp04",
+       "skill_type": "HealUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000019": {
+  "id": 331000019,
+  "name": "火の救済(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateFire.webp",
+  "effect": "ターン開始時 火属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001454,
+     "label": "Passive.LatentAbility_Field_Fire_HealDpRate01",
+     "name": "火の救済(小)",
+     "desc": "ターン開始時 火属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Fire)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Fire_HealDpRate01",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        50.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000020": {
+  "id": 331000020,
+  "name": "氷の救済(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateIce.webp",
+  "effect": "ターン開始時 氷属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001457,
+     "label": "Passive.LatentAbility_Field_Ice_HealDpRate01",
+     "name": "氷の救済(小)",
+     "desc": "ターン開始時 氷属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Ice)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Ice_HealDpRate01",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        50.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000021": {
+  "id": 331000021,
+  "name": "雷の救済(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateThunder.webp",
+  "effect": "ターン開始時 雷属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001460,
+     "label": "Passive.LatentAbility_Field_Thunder_HealDpRate01",
+     "name": "雷の救済(小)",
+     "desc": "ターン開始時 雷属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Thunder)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Thunder_HealDpRate01",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        50.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000022": {
+  "id": 331000022,
+  "name": "光の救済(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateLight.webp",
+  "effect": "ターン開始時 光属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001463,
+     "label": "Passive.LatentAbility_Field_Light_HealDpRate01",
+     "name": "光の救済(小)",
+     "desc": "ターン開始時 光属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Light)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Light_HealDpRate01",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        50.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000023": {
+  "id": 331000023,
+  "name": "闇の救済(小)",
+  "rank": "R",
+  "pool": 23,
+  "battle_w": 3.8261,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateDark.webp",
+  "effect": "ターン開始時 闇属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001466,
+     "label": "Passive.LatentAbility_Field_Dark_HealDpRate01",
+     "name": "闇の救済(小)",
+     "desc": "ターン開始時 闇属性強化フィールドが展開されていると\n味方全体のDPを50回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Dark)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Dark_HealDpRate01",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        50.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000101": {
+  "id": 331000101,
+  "name": "火の心得(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpFire.webp",
+  "effect": "自身の火属性スキル攻撃力を常時+30%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001401,
+     "label": "Passive.LatentAbility_AttackUp_Fire02",
+     "name": "火の心得(中)",
+     "desc": "自身の火属性スキル攻撃力を常時+30%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Fire02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Fire"
+       ],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000102": {
+  "id": 331000102,
+  "name": "氷の心得(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpIce.webp",
+  "effect": "自身の氷属性スキル攻撃力を常時+30%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001404,
+     "label": "Passive.LatentAbility_AttackUp_Ice02",
+     "name": "氷の心得(中)",
+     "desc": "自身の氷属性スキル攻撃力を常時+30%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Ice02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Ice"
+       ],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000103": {
+  "id": 331000103,
+  "name": "雷の心得(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpThunder.webp",
+  "effect": "自身の雷属性スキル攻撃力を常時+30%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001407,
+     "label": "Passive.LatentAbility_AttackUp_Thunder02",
+     "name": "雷の心得(中)",
+     "desc": "自身の雷属性スキル攻撃力を常時+30%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Thunder02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Thunder"
+       ],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000104": {
+  "id": 331000104,
+  "name": "光の心得(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpLight.webp",
+  "effect": "自身の光属性スキル攻撃力を常時+30%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001410,
+     "label": "Passive.LatentAbility_AttackUp_Light02",
+     "name": "光の心得(中)",
+     "desc": "自身の光属性スキル攻撃力を常時+30%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Light02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Light"
+       ],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000105": {
+  "id": 331000105,
+  "name": "闇の心得(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpDark.webp",
+  "effect": "自身の闇属性スキル攻撃力を常時+30%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001413,
+     "label": "Passive.LatentAbility_AttackUp_Dark02",
+     "name": "闇の心得(中)",
+     "desc": "自身の闇属性スキル攻撃力を常時+30%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Dark02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Dark"
+       ],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000106": {
+  "id": 331000106,
+  "name": "ブレイクポイント(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpDP.webp",
+  "effect": "自身の対DPスキル攻撃力を常時+20%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001416,
+     "label": "Passive.LatentAbility_AttackUp_Dp02",
+     "name": "ブレイクポイント(中)",
+     "desc": "自身の対DPスキル攻撃力を常時+20%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Dp02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.2,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000107": {
+  "id": 331000107,
+  "name": "アタックポイント(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpHP.webp",
+  "effect": "自身の対HPスキル攻撃力を常時+20%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001419,
+     "label": "Passive.LatentAbility_AttackUp_Hp02",
+     "name": "アタックポイント(中)",
+     "desc": "自身の対HPスキル攻撃力を常時+20%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Hp02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.2,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000108": {
+  "id": 331000108,
+  "name": "ブラストポイント(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "DamageRateUP.webp",
+  "effect": "自身のスキル攻撃時の破壊率上昇量を常時+7%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001422,
+     "label": "Passive.LatentAbility_DamageRateUp02",
+     "name": "ブラストポイント(中)",
+     "desc": "自身のスキル攻撃時の破壊率上昇量を常時+7%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_DamageRateUp02",
+       "skill_type": "DamageRateUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.07,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000109": {
+  "id": 331000109,
+  "name": "平癒(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "BuffRecoveryUP.webp",
+  "effect": "自身がかけるDP回復スキルの効果量+7%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001425,
+     "label": "Passive.LatentAbility_GiveHealUp02",
+     "name": "平癒(中)",
+     "desc": "自身がかけるDP回復スキルの効果量+7%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveHealUp02",
+       "skill_type": "GiveHealUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.07,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000110": {
+  "id": 331000110,
+  "name": "衰微(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "GiveDebuffUp.webp",
+  "effect": "自身がかける防御力ダウンの効果量+7%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001428,
+     "label": "Passive.LatentAbility_GiveDefenseDebuffUp02",
+     "name": "衰微(中)",
+     "desc": "自身がかける防御力ダウンの効果量+7%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveDefenseDebuffUp02",
+       "skill_type": "GiveDefenseDebuffUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.07,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000111": {
+  "id": 331000111,
+  "name": "聡明(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUp.webp",
+  "effect": "自身がかけるスキル攻撃力アップの効果量+7%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001431,
+     "label": "Passive.LatentAbility_GiveAttackBuffUp02",
+     "name": "聡明(中)",
+     "desc": "自身がかけるスキル攻撃力アップの効果量+7%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveAttackBuffUp02",
+       "skill_type": "GiveAttackBuffUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.07,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000112": {
+  "id": 331000112,
+  "name": "剛気(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackUp.webp",
+  "effect": "オーバードライブ中 自身のスキル攻撃力+12%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001434,
+     "label": "Passive.LatentAbility_OverDrive_AttackUp02",
+     "name": "剛気(中)",
+     "desc": "オーバードライブ中 自身のスキル攻撃力+12%",
+     "info": "",
+     "timing": "OnOverdriveStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_OverDrive_AttackUp02",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.12,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "OverDriveEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000113": {
+  "id": 331000113,
+  "name": "昂奮(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "AttackUp.webp",
+  "effect": "行動開始時 自身のトークン1つにつき 自身の攻撃力+3%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001437,
+     "label": "Passive.LatentAbility_AttackUpPerToken02",
+     "name": "昂奮(中)",
+     "desc": "行動開始時 自身のトークン1つにつき 自身の攻撃力+3%",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUpPerToken02",
+       "skill_type": "AttackUpPerToken",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.03,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000114": {
+  "id": 331000114,
+  "name": "昂然(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "DamageRateUP.webp",
+  "effect": "行動開始時 自身のトークン1つにつき 自身の破壊率上昇量+2%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001440,
+     "label": "Passive.LatentAbility_DamageRateUpPerToken02",
+     "name": "昂然(中)",
+     "desc": "行動開始時 自身のトークン1つにつき 自身の破壊率上昇量+2%",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_DamageRateUpPerToken02",
+       "skill_type": "DamageRateUpPerToken",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.02,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000115": {
+  "id": 331000115,
+  "name": "後方待機(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "ターン開始時 後衛にいると 自身のDP+5%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001443,
+     "label": "Passive.LatentAbility_HealDpRate02",
+     "name": "後方待機(中)",
+     "desc": "ターン開始時 後衛にいると 自身のDP+5%",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsFront()==0",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_HealDpRate02",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000116": {
+  "id": 331000116,
+  "name": "一呼吸(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "バトル勝利時 自身のDP+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001446,
+     "label": "Passive.LatentAbility_HealDpRate05",
+     "name": "一呼吸(中)",
+     "desc": "バトル勝利時 自身のDP+10%",
+     "info": "",
+     "timing": "OnBattleWin",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_HealDpRate05",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000117": {
+  "id": 331000117,
+  "name": "泰然自若(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "バトル開始時 敵が2体以上いると\n自身のDP+15%(120%まで上限突破可)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001449,
+     "label": "Passive.LatentAbility_Condition_HealDpRate02",
+     "name": "泰然自若(中)",
+     "desc": "バトル開始時 敵が2体以上いると\n自身のDP+15%(120%まで上限突破可)",
+     "info": "",
+     "timing": "OnBattleStart",
+     "condition": "CountBC(IsPlayer()==0&&IsDead()==0)>=2",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Condition_HealDpRate02",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.15,
+        0.0
+       ],
+       "value": [
+        1.2,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000118": {
+  "id": 331000118,
+  "name": "休息上手(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "BuffRecoveryUP.webp",
+  "effect": "行動開始時 後衛にいると 自身が受ける\nDP回復スキルの効果量+20%(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001452,
+     "label": "Passive.LatentAbility_GiveHealUp05",
+     "name": "休息上手(中)",
+     "desc": "行動開始時 後衛にいると 自身が受ける\nDP回復スキルの効果量+20%(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "IsFront()==0",
+     "activ_rate": 0,
+     "effect": "",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveHealUp05",
+       "skill_type": "HealUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.2,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000119": {
+  "id": 331000119,
+  "name": "火の救済(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateFire.webp",
+  "effect": "ターン開始時 火属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001455,
+     "label": "Passive.LatentAbility_Field_Fire_HealDpRate02",
+     "name": "火の救済(中)",
+     "desc": "ターン開始時 火属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Fire)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Fire_HealDpRate02",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        75.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000120": {
+  "id": 331000120,
+  "name": "氷の救済(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateIce.webp",
+  "effect": "ターン開始時 氷属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001458,
+     "label": "Passive.LatentAbility_Field_Ice_HealDpRate02",
+     "name": "氷の救済(中)",
+     "desc": "ターン開始時 氷属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Ice)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Ice_HealDpRate02",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        75.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000121": {
+  "id": 331000121,
+  "name": "雷の救済(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateThunder.webp",
+  "effect": "ターン開始時 雷属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001461,
+     "label": "Passive.LatentAbility_Field_Thunder_HealDpRate02",
+     "name": "雷の救済(中)",
+     "desc": "ターン開始時 雷属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Thunder)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Thunder_HealDpRate02",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        75.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000122": {
+  "id": 331000122,
+  "name": "光の救済(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateLight.webp",
+  "effect": "ターン開始時 光属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001464,
+     "label": "Passive.LatentAbility_Field_Light_HealDpRate02",
+     "name": "光の救済(中)",
+     "desc": "ターン開始時 光属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Light)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Light_HealDpRate02",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        75.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000123": {
+  "id": 331000123,
+  "name": "闇の救済(中)",
+  "rank": "SR",
+  "pool": 23,
+  "battle_w": 0.3043,
+  "item_w": 1.087,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateDark.webp",
+  "effect": "ターン開始時 闇属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001467,
+     "label": "Passive.LatentAbility_Field_Dark_HealDpRate02",
+     "name": "闇の救済(中)",
+     "desc": "ターン開始時 闇属性強化フィールドが展開されていると\n味方全体のDPを75回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Dark)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Dark_HealDpRate02",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        75.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000201": {
+  "id": 331000201,
+  "name": "火の心得(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpFire.webp",
+  "effect": "自身の火属性スキル攻撃力を常時+60%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001402,
+     "label": "Passive.LatentAbility_AttackUp_Fire03",
+     "name": "火の心得(大)",
+     "desc": "自身の火属性スキル攻撃力を常時+60%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Fire03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Fire"
+       ],
+       "power": [
+        0.6,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000202": {
+  "id": 331000202,
+  "name": "氷の心得(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpIce.webp",
+  "effect": "自身の氷属性スキル攻撃力を常時+60%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001405,
+     "label": "Passive.LatentAbility_AttackUp_Ice03",
+     "name": "氷の心得(大)",
+     "desc": "自身の氷属性スキル攻撃力を常時+60%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Ice03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Ice"
+       ],
+       "power": [
+        0.6,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000203": {
+  "id": 331000203,
+  "name": "雷の心得(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpThunder.webp",
+  "effect": "自身の雷属性スキル攻撃力を常時+60%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001408,
+     "label": "Passive.LatentAbility_AttackUp_Thunder03",
+     "name": "雷の心得(大)",
+     "desc": "自身の雷属性スキル攻撃力を常時+60%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Thunder03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Thunder"
+       ],
+       "power": [
+        0.6,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000204": {
+  "id": 331000204,
+  "name": "光の心得(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpLight.webp",
+  "effect": "自身の光属性スキル攻撃力を常時+60%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001411,
+     "label": "Passive.LatentAbility_AttackUp_Light03",
+     "name": "光の心得(大)",
+     "desc": "自身の光属性スキル攻撃力を常時+60%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Light03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Light"
+       ],
+       "power": [
+        0.6,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000205": {
+  "id": 331000205,
+  "name": "闇の心得(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpDark.webp",
+  "effect": "自身の闇属性スキル攻撃力を常時+60%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001414,
+     "label": "Passive.LatentAbility_AttackUp_Dark03",
+     "name": "闇の心得(大)",
+     "desc": "自身の闇属性スキル攻撃力を常時+60%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Dark03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [
+        "Dark"
+       ],
+       "power": [
+        0.6,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000206": {
+  "id": 331000206,
+  "name": "ブレイクポイント(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpDP.webp",
+  "effect": "自身の対DPスキル攻撃力を常時+30%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001417,
+     "label": "Passive.LatentAbility_AttackUp_Dp03",
+     "name": "ブレイクポイント(大)",
+     "desc": "自身の対DPスキル攻撃力を常時+30%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Dp03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000207": {
+  "id": 331000207,
+  "name": "アタックポイント(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUpHP.webp",
+  "effect": "自身の対HPスキル攻撃力を常時+30%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001420,
+     "label": "Passive.LatentAbility_AttackUp_Hp03",
+     "name": "アタックポイント(大)",
+     "desc": "自身の対HPスキル攻撃力を常時+30%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUp_Hp03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000208": {
+  "id": 331000208,
+  "name": "ブラストポイント(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "DamageRateUP.webp",
+  "effect": "自身のスキル攻撃時の破壊率上昇量を常時+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001423,
+     "label": "Passive.LatentAbility_DamageRateUp03",
+     "name": "ブラストポイント(大)",
+     "desc": "自身のスキル攻撃時の破壊率上昇量を常時+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_DamageRateUp03",
+       "skill_type": "DamageRateUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000209": {
+  "id": 331000209,
+  "name": "平癒(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "BuffRecoveryUP.webp",
+  "effect": "自身がかけるDP回復スキルの効果量+10%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001426,
+     "label": "Passive.LatentAbility_GiveHealUp03",
+     "name": "平癒(大)",
+     "desc": "自身がかけるDP回復スキルの効果量+10%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveHealUp03",
+       "skill_type": "GiveHealUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000210": {
+  "id": 331000210,
+  "name": "衰微(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "GiveDebuffUp.webp",
+  "effect": "自身がかける防御力ダウンの効果量+10%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001429,
+     "label": "Passive.LatentAbility_GiveDefenseDebuffUp03",
+     "name": "衰微(大)",
+     "desc": "自身がかける防御力ダウンの効果量+10%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveDefenseDebuffUp03",
+       "skill_type": "GiveDefenseDebuffUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000211": {
+  "id": 331000211,
+  "name": "聡明(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackBuffUp.webp",
+  "effect": "自身がかけるスキル攻撃力アップの効果量+10%\n(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001432,
+     "label": "Passive.LatentAbility_GiveAttackBuffUp03",
+     "name": "聡明(大)",
+     "desc": "自身がかけるスキル攻撃力アップの効果量+10%\n(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveAttackBuffUp03",
+       "skill_type": "GiveAttackBuffUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000212": {
+  "id": 331000212,
+  "name": "剛気(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackUp.webp",
+  "effect": "オーバードライブ中 自身のスキル攻撃力+20%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001435,
+     "label": "Passive.LatentAbility_OverDrive_AttackUp03",
+     "name": "剛気(大)",
+     "desc": "オーバードライブ中 自身のスキル攻撃力+20%",
+     "info": "",
+     "timing": "OnOverdriveStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_OverDrive_AttackUp03",
+       "skill_type": "AttackUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.2,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "OverDriveEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000213": {
+  "id": 331000213,
+  "name": "昂奮(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackUp.webp",
+  "effect": "行動開始時 自身のトークン1つにつき 自身の攻撃力+5%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001438,
+     "label": "Passive.LatentAbility_AttackUpPerToken03",
+     "name": "昂奮(大)",
+     "desc": "行動開始時 自身のトークン1つにつき 自身の攻撃力+5%",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_AttackUpPerToken03",
+       "skill_type": "AttackUpPerToken",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000214": {
+  "id": 331000214,
+  "name": "昂然(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "DamageRateUP.webp",
+  "effect": "行動開始時 自身のトークン1つにつき 自身の破壊率上昇量+3%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001441,
+     "label": "Passive.LatentAbility_DamageRateUpPerToken03",
+     "name": "昂然(大)",
+     "desc": "行動開始時 自身のトークン1つにつき 自身の破壊率上昇量+3%",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_DamageRateUpPerToken03",
+       "skill_type": "DamageRateUpPerToken",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.03,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000215": {
+  "id": 331000215,
+  "name": "後方待機(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "ターン開始時 後衛にいると 自身のDP+7%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001444,
+     "label": "Passive.LatentAbility_HealDpRate03",
+     "name": "後方待機(大)",
+     "desc": "ターン開始時 後衛にいると 自身のDP+7%",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsFront()==0",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_HealDpRate03",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.07,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000216": {
+  "id": 331000216,
+  "name": "一呼吸(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "バトル勝利時 自身のDP+15%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001447,
+     "label": "Passive.LatentAbility_HealDpRate06",
+     "name": "一呼吸(大)",
+     "desc": "バトル勝利時 自身のDP+15%",
+     "info": "",
+     "timing": "OnBattleWin",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_HealDpRate06",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.15,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000217": {
+  "id": 331000217,
+  "name": "泰然自若(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "バトル開始時 敵が2体以上いると\n自身のDP+20%(120%まで上限突破可)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001450,
+     "label": "Passive.LatentAbility_Condition_HealDpRate03",
+     "name": "泰然自若(大)",
+     "desc": "バトル開始時 敵が2体以上いると\n自身のDP+20%(120%まで上限突破可)",
+     "info": "",
+     "timing": "OnBattleStart",
+     "condition": "CountBC(IsPlayer()==0&&IsDead()==0)>=2",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Condition_HealDpRate03",
+       "skill_type": "HealDpRate",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.2,
+        0.0
+       ],
+       "value": [
+        1.2,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000218": {
+  "id": 331000218,
+  "name": "休息上手(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "BuffRecoveryUP.webp",
+  "effect": "行動開始時 後衛にいると 自身が受ける\nDP回復スキルの効果量+30%(アクティブスキルのみ)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001453,
+     "label": "Passive.LatentAbility_GiveHealUp06",
+     "name": "休息上手(大)",
+     "desc": "行動開始時 後衛にいると 自身が受ける\nDP回復スキルの効果量+30%(アクティブスキルのみ)",
+     "info": "",
+     "timing": "OnPlayerTurnStart",
+     "condition": "IsFront()==0",
+     "activ_rate": 0,
+     "effect": "",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_GiveHealUp06",
+       "skill_type": "HealUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.3,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "PlayerTurnEnd",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000219": {
+  "id": 331000219,
+  "name": "火の救済(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateFire.webp",
+  "effect": "ターン開始時 火属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001456,
+     "label": "Passive.LatentAbility_Field_Fire_HealDpRate03",
+     "name": "火の救済(大)",
+     "desc": "ターン開始時 火属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Fire)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Fire_HealDpRate03",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        100.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000220": {
+  "id": 331000220,
+  "name": "氷の救済(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateIce.webp",
+  "effect": "ターン開始時 氷属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001459,
+     "label": "Passive.LatentAbility_Field_Ice_HealDpRate03",
+     "name": "氷の救済(大)",
+     "desc": "ターン開始時 氷属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Ice)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Ice_HealDpRate03",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        100.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000221": {
+  "id": 331000221,
+  "name": "雷の救済(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateThunder.webp",
+  "effect": "ターン開始時 雷属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001462,
+     "label": "Passive.LatentAbility_Field_Thunder_HealDpRate03",
+     "name": "雷の救済(大)",
+     "desc": "ターン開始時 雷属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Thunder)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Thunder_HealDpRate03",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        100.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000222": {
+  "id": 331000222,
+  "name": "光の救済(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateLight.webp",
+  "effect": "ターン開始時 光属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001465,
+     "label": "Passive.LatentAbility_Field_Light_HealDpRate03",
+     "name": "光の救済(大)",
+     "desc": "ターン開始時 光属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Light)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Light_HealDpRate03",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        100.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000223": {
+  "id": 331000223,
+  "name": "闇の救済(大)",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRateDark.webp",
+  "effect": "ターン開始時 闇属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001468,
+     "label": "Passive.LatentAbility_Field_Dark_HealDpRate03",
+     "name": "闇の救済(大)",
+     "desc": "ターン開始時 闇属性強化フィールドが展開されていると\n味方全体のDPを100回復",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "IsZone(Dark)==1",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Field_Dark_HealDpRate03",
+       "skill_type": "HealDp",
+       "target_type": "AllyAll",
+       "type": null,
+       "elements": [],
+       "power": [
+        100.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000224": {
+  "id": 331000224,
+  "name": "超絶技巧",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "CriticalRateUp.webp",
+  "effect": "自身のクリティカル率を常時+100%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001469,
+     "label": "Passive.LatentAbility_CriticalRateUp01",
+     "name": "超絶技巧",
+     "desc": "自身のクリティカル率を常時+100%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "CriticalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_CriticalRateUp01",
+       "skill_type": "CriticalRateUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        1.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000225": {
+  "id": 331000225,
+  "name": "意気衝天",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "MoraleUp.webp",
+  "effect": "初戦開始時 自身の士気レベルを2上昇",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001470,
+     "label": "Passive.LatentAbility_Morale01",
+     "name": "意気衝天",
+     "desc": "初戦開始時 自身の士気レベルを2上昇",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Morale01",
+       "skill_type": "Morale",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        2.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000226": {
+  "id": 331000226,
+  "name": "護符",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "DebuffGuard.webp",
+  "effect": "ターン開始時 自身が封印状態のとき\n自身の封印状態を解除(出撃中1回)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001471,
+     "label": "Passive.LatentAbility_DebuffGuard01",
+     "name": "護符",
+     "desc": "ターン開始時 自身が封印状態のとき\n自身の封印状態を解除(出撃中1回)",
+     "info": "",
+     "timing": "OnEveryTurn",
+     "condition": "SpecialStatusCountByType(24)",
+     "activ_rate": 0,
+     "effect": "HealDp_Buff",
+     "auto_type": "None",
+     "limit": 1,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_DebuffGuard01",
+       "skill_type": "RemoveSpecialStatus",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": [
+        "Imprison"
+       ],
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "OneShot",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000227": {
+  "id": 331000227,
+  "name": "伝播",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealDpRate.webp",
+  "effect": "自身がEXスキル使用後 前衛のDP+5%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001472,
+     "label": "Passive.LatentAbility_HitOnExSkill_HealDpRate01",
+     "name": "伝播",
+     "desc": "自身がEXスキル使用後 前衛のDP+5%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_HitOnExSkill_HealDpRate01",
+       "skill_type": "AdditionalHitOnExtraSkill",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        null,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       },
+       "sv": "Passive.LatentAbility_HitOnExSkill_HealDpRate01_2"
+      },
+      {
+       "label": "Passive.LatentAbility_HitOnExSkill_HealDpRate01_2",
+       "skill_type": "HealDpRate",
+       "target_type": "AllyFront",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.05,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       },
+       "ref": true
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000228": {
+  "id": 331000228,
+  "name": "一気呵成",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "HealSp_02.webp",
+  "effect": "オーバードライブ発動時 自身のSP+2\n(SP99まで上限突破可)(出撃中1回)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001473,
+     "label": "Passive.LatentAbility_OverDrive_HealSp01",
+     "name": "一気呵成",
+     "desc": "オーバードライブ発動時 自身のSP+2\n(SP99まで上限突破可)(出撃中1回)",
+     "info": "",
+     "timing": "OnOverdriveStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "HealSp",
+     "auto_type": "None",
+     "limit": 1,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_OverDrive_HealSp01",
+       "skill_type": "HealSp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        2.0,
+        0.0
+       ],
+       "value": [
+        99.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000229": {
+  "id": 331000229,
+  "name": "開路先鋒",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "OverDrivePointUp.webp",
+  "effect": "自身の攻撃で敵をブレイクしたとき\nオーバードライブゲージ+10%",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001474,
+     "label": "Passive.LatentAbility_Break_OverDrivePointUp01",
+     "name": "開路先鋒",
+     "desc": "自身の攻撃で敵をブレイクしたとき\nオーバードライブゲージ+10%",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Break_OverDrivePointUp01",
+       "skill_type": "AdditionalHitOnBreaking",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        null,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       },
+       "sv": "Passive.LatentAbility_Break_OverDrivePointUp01_2"
+      },
+      {
+       "label": "Passive.LatentAbility_Break_OverDrivePointUp01_2",
+       "skill_type": "OverDrivePointUp",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.1,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       },
+       "ref": true
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000230": {
+  "id": 331000230,
+  "name": "憎まれ上手",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "Target.webp",
+  "effect": "バトル開始時 敵の攻撃を自身に集中させる(2回)",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001475,
+     "label": "Passive.LatentAbility_Cover01",
+     "name": "憎まれ上手",
+     "desc": "バトル開始時 敵の攻撃を自身に集中させる(2回)",
+     "info": "",
+     "timing": "OnBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "DefaultDebuff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Cover01",
+       "skill_type": "Provoke",
+       "target_type": "All",
+       "type": null,
+       "elements": [],
+       "power": [
+        2.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000231": {
+  "id": 331000231,
+  "name": "虎に翼",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "AttackUp.webp",
+  "effect": "自身の攻撃で敵をブレイクしたとき 自身に追加ターン",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001476,
+     "label": "Passive.LatentAbility_Break_AdditionalTurn01",
+     "name": "虎に翼",
+     "desc": "自身の攻撃で敵をブレイクしたとき 自身に追加ターン",
+     "info": "",
+     "timing": "OnFirstBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "NormalBuff_Up",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_Break_AdditionalTurn01",
+       "skill_type": "AdditionalHitOnBreaking",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        null,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Eternal",
+        "exitVal": [
+         0,
+         0
+        ]
+       },
+       "sv": "Passive.LatentAbility_Break_AdditionalTurn01_2"
+      },
+      {
+       "label": "Passive.LatentAbility_Break_AdditionalTurn01_2",
+       "skill_type": "AdditionalTurn",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        1.0,
+        0.0
+       ],
+       "value": [
+        0.0,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 0.0,
+        "hp": 0.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 0,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "None",
+        "exitVal": [
+         0,
+         0
+        ]
+       },
+       "ref": true
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331000232": {
+  "id": 331000232,
+  "name": "ウォームアップ",
+  "rank": "SSR",
+  "pool": 32,
+  "battle_w": 0.0781,
+  "item_w": 0.7812,
+  "chara": null,
+  "unique": false,
+  "image": "Charge.webp",
+  "effect": "バトル開始時 自身をチャージ(スキルを強化)する",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "PassiveSkill",
+    "value_type": "RealNumber",
+    "value": [
+     0,
+     0
+    ],
+    "skill": {
+     "category": "Passive",
+     "id": 57001477,
+     "label": "Passive.LatentAbility_BuffCharge01",
+     "name": "ウォームアップ",
+     "desc": "バトル開始時 自身をチャージ(スキルを強化)する",
+     "info": "",
+     "timing": "OnBattleStart",
+     "condition": "",
+     "activ_rate": 0,
+     "effect": "ChargeBuff",
+     "auto_type": "None",
+     "limit": 0,
+     "labels": null,
+     "parts": [
+      {
+       "label": "Passive.LatentAbility_BuffCharge01",
+       "skill_type": "BuffCharge",
+       "target_type": "Self",
+       "type": null,
+       "elements": [],
+       "power": [
+        0.3,
+        0.3
+       ],
+       "value": [
+        0.2,
+        0.0
+       ],
+       "strval": [
+        -1,
+        -1
+       ],
+       "cond": "",
+       "sstl": null,
+       "dv": 0,
+       "multipliers": {
+        "dp": 1.0,
+        "hp": 1.0,
+        "dr": 0.0
+       },
+       "diff_for_max": 0,
+       "parameters": {
+        "str": 0,
+        "wis": 1,
+        "dex": 0,
+        "spr": 0,
+        "luk": 0,
+        "con": 0
+       },
+       "growth": [],
+       "hits": [],
+       "hit_condition": "",
+       "target_condition": "",
+       "effect": {
+        "ir": false,
+        "category": "None",
+        "limitType": "None",
+        "exitCond": "Count",
+        "exitVal": [
+         1,
+         0
+        ]
+       }
+      }
+     ],
+     "in_date": "2026-08-21 02:00:00+00:00",
+     "card_form": ""
+    }
+   }
+  ]
+ },
+ "331001101": {
+  "id": 331001101,
+  "name": "あたしの伝説はこれから始まる",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "茅森 月歌 — Ruka Kayamori — ",
+  "unique": true,
+  "image": "RKayamoriIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331001201": {
+  "id": 331001201,
+  "name": "Hello World",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "和泉 ユキ — Yuki Izumi — ユッキー Yukkii",
+  "unique": true,
+  "image": "YIzumiIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331001301": {
+  "id": 331001301,
+  "name": "救世主様のお出ましや",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "逢川 めぐみ — Megumi Aikawa — めぐみん Megumin",
+  "unique": true,
+  "image": "MAikawaIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331001401": {
+  "id": 331001401,
+  "name": "真実は一つとは限らない",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "東城 つかさ — Tsukasa Tojo — つかさっち Tsukasacchi",
+  "unique": true,
+  "image": "TTojoIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331001501": {
+  "id": 331001501,
+  "name": "呼吸をするように息の根を止める",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "朝倉 可憐 — Karen Asakura — かれりん Karerin",
+  "unique": true,
+  "image": "KAsakuraIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331001701": {
+  "id": 331001701,
+  "name": "天下一品",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "國見 タマ — Tama Kunimi — おタマさん Otamasan",
+  "unique": true,
+  "image": "TKunimiIcon.webp",
+  "effect": "スタイルの精神, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331002101": {
+  "id": 331002101,
+  "name": "どうか安寧な記憶を",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "蒼井 えりか — Erika Aoi — ",
+  "unique": true,
+  "image": "EAoiIcon.webp",
+  "effect": "スタイルの体力, 精神 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331002201": {
+  "id": 331002201,
+  "name": "インフェルノに焼かれな",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "水瀬 いちご — Ichigo Minase — ",
+  "unique": true,
+  "image": "IMinaseIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331002301": {
+  "id": 331002301,
+  "name": "ニブルヘイムで凍えろにゃ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "水瀬 すもも — Sumomo Minase — ",
+  "unique": true,
+  "image": "SMinaseIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331002401": {
+  "id": 331002401,
+  "name": "新鮮な「死」を見せてくれ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "樋口 聖華 — Seika Higuchi — ひぐみん Higumin",
+  "unique": true,
+  "image": "SHiguchiIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331002501": {
+  "id": 331002501,
+  "name": "眠れ、イノセントレクイエム",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "柊木 梢 — Kozue Hiiragi — こじゅ Koju",
+  "unique": true,
+  "image": "KHiiragiIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331002601": {
+  "id": 331002601,
+  "name": "ヴァゥーーーーーーー！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "ビャッコ — Byakko — ",
+  "unique": true,
+  "image": "ByakkoIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331003101": {
+  "id": 331003101,
+  "name": "この世界は私の実験台よ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "山脇・ボン・イヴァール — Ivar Bon Yamawaki — ワッキー Wakkii",
+  "unique": true,
+  "image": "BIYamawakiIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331003201": {
+  "id": 331003201,
+  "name": "星の導きがあらんことを",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "桜庭 星羅 — Seira Sakuraba — さくちゃん SakuChan",
+  "unique": true,
+  "image": "SSakurabaIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331003301": {
+  "id": 331003301,
+  "name": "忘却は死、追憶に生きよ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "天音 巫呼 — Miko Tenne — 天然ちゃん TennenChan",
+  "unique": true,
+  "image": "MTenneIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331003401": {
+  "id": 331003401,
+  "name": "世界征服開始でゲス！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "豊後 弥生 — Yayoi Bungo — ぶんちゃん BunChan",
+  "unique": true,
+  "image": "YBungoIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331003501": {
+  "id": 331003501,
+  "name": "イッツニンジャショータイム！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "神崎 アーデルハイド — Adelheid Kanzaki — アーさん AaSan",
+  "unique": true,
+  "image": "AKanzakiIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331003601": {
+  "id": 331003601,
+  "name": "全滅のご注文承りました",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "佐月 マリ — Mari Satsuki — マリー Marii",
+  "unique": true,
+  "image": "MSatsukiIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331004101": {
+  "id": 331004101,
+  "name": "ノブレス・オブリージュ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "白河 ユイナ — Yuina Shirakawa — ユイナ先輩 YuinaSenpai",
+  "unique": true,
+  "image": "YShirakawaIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331004201": {
+  "id": 331004201,
+  "name": "風林火山",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "月城 最中 — Monaka Tsukishiro — もなにゃん Monanyan",
+  "unique": true,
+  "image": "MTsukishiroIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331004301": {
+  "id": 331004301,
+  "name": "鳴らせ退魔の弦！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "桐生 美也 — Miya Kiryu — みゃーさん MyaaSan",
+  "unique": true,
+  "image": "MKiryuIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331004401": {
+  "id": 331004401,
+  "name": "カワイイは最強ですわ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "菅原 千恵 — Chie Sugawara — 菅やん Sugayan",
+  "unique": true,
+  "image": "CSugaharaIcon.webp",
+  "effect": "スタイルの体力, 精神 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331004501": {
+  "id": 331004501,
+  "name": "寄らば斬る！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "小笠原 緋雨 — Hisame Ogasahara — 緋雨っち Hisamecchi",
+  "unique": true,
+  "image": "HOgasawaraIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331004601": {
+  "id": 331004601,
+  "name": "五穀豊穣、刈り入れ時だね！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "蔵 里見 — Satomi Kura — 蔵っち Kuracchi",
+  "unique": true,
+  "image": "SKuraIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331005101": {
+  "id": 331005101,
+  "name": "天元、取ったり",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "二階堂 三郷 — Misato Nikaido — みさりん Misarin",
+  "unique": true,
+  "image": "MNikaidoIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331005201": {
+  "id": 331005201,
+  "name": "世界をあーし色に染め上げるッス",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "石井 色葉 — Iroha Ishii — いろっち Irocchi",
+  "unique": true,
+  "image": "IIshiiIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331005301": {
+  "id": 331005301,
+  "name": "Make a Change…Kill Yourself",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "命 吹雪 — Fubuki Mikoto — ふぶきん Fubukin",
+  "unique": true,
+  "image": "FMikotoIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331005401": {
+  "id": 331005401,
+  "name": "常に上を向いて行きましょう",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "室伏 理沙 — Risa Murofushi — りさママ RisaMama",
+  "unique": true,
+  "image": "RMurohushiIcon.webp",
+  "effect": "スタイルの精神, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331005501": {
+  "id": 331005501,
+  "name": "エースをねらわれるな",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "伊達 朱里 — Akari Date — あかりん Akarin",
+  "unique": true,
+  "image": "ADateIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331005601": {
+  "id": 331005601,
+  "name": "どこまでも潜るさー",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "瑞原 あいな — Aina Mizuhara — あいちん Aichin",
+  "unique": true,
+  "image": "AMizuharaIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331006101": {
+  "id": 331006101,
+  "name": "大島家長女ここにあり",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "大島 一千子 — Ichiko Ohshima — いっちー Icchii",
+  "unique": true,
+  "image": "IcOhshimaIcon.webp",
+  "effect": "スタイルの体力, 精神 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331006201": {
+  "id": 331006201,
+  "name": "うぬぼれ、大いに結構",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "大島 二以奈 — Niina Ohshima — ニーナ Niina",
+  "unique": true,
+  "image": "NiOhshimaIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331006301": {
+  "id": 331006301,
+  "name": "はいよ、戦力お待たせ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "大島 三野里 — Minori Ohshima — みのりん Minorin",
+  "unique": true,
+  "image": "MiOhshimaIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331006401": {
+  "id": 331006401,
+  "name": "頑張らない！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "大島 四ツ葉 — Yotsuha Ohshima — よっつん Yottsun",
+  "unique": true,
+  "image": "YoOhshimaIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331006501": {
+  "id": 331006501,
+  "name": "オープン・ザ・ロック",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "大島 五十鈴 — Isuzu Ohshima — 五十鈴っち Isuzucchi",
+  "unique": true,
+  "image": "IrOhshimaIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331006601": {
+  "id": 331006601,
+  "name": "あたしはこけたりしない",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "大島 六宇亜 — Muua Ohshima — ムーア Muua",
+  "unique": true,
+  "image": "MuOhshimaIcon.webp",
+  "effect": "スタイルの精神, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331007101": {
+  "id": 331007101,
+  "name": "お嬢様の仰せのままに",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "柳 美音 — Mion Yanagi — やなぎん Yanagin",
+  "unique": true,
+  "image": "MYanagiIcon.webp",
+  "effect": "スタイルの精神, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331007201": {
+  "id": 331007201,
+  "name": "センスの違いを見せてやる",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "丸山 奏多 — Kanata Maruyama — まるちゃん MaruChan",
+  "unique": true,
+  "image": "KMaruyamaIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331007301": {
+  "id": 331007301,
+  "name": "ここが私のステージだ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "華村 詩紀 — Shiki Hanamura — シッキー Shikkii",
+  "unique": true,
+  "image": "SHanamuraIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331007401": {
+  "id": 331007401,
+  "name": "どんな戦場でもおまかせあれ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "松岡 チロル — Chiroru Matsuoka — マツチロ Matsuchiro",
+  "unique": true,
+  "image": "CMatsuokaIcon.webp",
+  "effect": "スタイルの体力, 精神 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331007501": {
+  "id": 331007501,
+  "name": "相伝の一閃、いざ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "夏目 祈 — Inori Natsume — いのりん Inorin",
+  "unique": true,
+  "image": "INatsumeIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331007601": {
+  "id": 331007601,
+  "name": "うちの背中についてきんさい！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "黒沢 真希 — Maki Kurosawa — まっきー Makkii",
+  "unique": true,
+  "image": "MKurosawaIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331008101": {
+  "id": 331008101,
+  "name": "Ready, steady. die",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "キャロル・リーパー — Carole Reaper — キャロル Kyaroru",
+  "unique": true,
+  "image": "CReaperIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331008201": {
+  "id": 331008201,
+  "name": "我が覇道を見よ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "李 映夏 — Yingxia Li — ユンユン Yunyun",
+  "unique": true,
+  "image": "LShanhuaIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331008301": {
+  "id": 331008301,
+  "name": "真実は一つだけ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "アイリーン・レドメイン — Irene Redmayne — アイリン Airin",
+  "unique": true,
+  "image": "IRedmayneIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331008401": {
+  "id": 331008401,
+  "name": "数こそ万物の根源",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "ヴリティカ・バラクリシュナン — Vritika Balakrishnan — ヴリちゃん VuriChan",
+  "unique": true,
+  "image": "VBalakrishnanIcon.webp",
+  "effect": "スタイルの体力, 精神 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331008501": {
+  "id": 331008501,
+  "name": "さあ子羊ども懺悔の時間だ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "マリア・デ・アンジェリス — Maria de Angelis — マリリン Maririn",
+  "unique": true,
+  "image": "MdAngelisIcon.webp",
+  "effect": "スタイルの精神, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331008601": {
+  "id": 331008601,
+  "name": "シャロを愛して",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "シャルロッタ・スコポフスカヤ — Charlotta Skopovskaya — シャロ Sharo",
+  "unique": true,
+  "image": "CSkopovskayaIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331009201": {
+  "id": 331009201,
+  "name": "ウマ確あげぽよ余裕のよっちゃん",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "成瀬 ヒカリ — Hikari Naruse — ",
+  "unique": true,
+  "image": "HNaruseIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331100101": {
+  "id": 331100101,
+  "name": "夏草や、兵どもが夢の跡",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "手塚 咲 — Saki Tezuka — づかっちゃん ZukaChan",
+  "unique": true,
+  "image": "STezukaIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331100201": {
+  "id": 331100201,
+  "name": "ハブユビーンナグッボーイ？",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "七瀬 七海 — Nanami Nanase — ななみん Nanamin",
+  "unique": true,
+  "image": "NNanaseIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331200101": {
+  "id": 331200101,
+  "name": "ガードスキル・サモンセラフ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "立華 かなで — Kanade Tachibana — ",
+  "unique": true,
+  "image": "AliceAIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331200201": {
+  "id": 331200201,
+  "name": "あたしは戦う、あんな人生受け入れられないから！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "仲村 ゆり — Yuri Nakamura — ",
+  "unique": true,
+  "image": "AliceBIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331200301": {
+  "id": 331200301,
+  "name": "移り変わらぬ気持ち",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "入江 みゆき — Miyuki Irie — ",
+  "unique": true,
+  "image": "AliceCIcon.webp",
+  "effect": "スタイルの体力, 精神 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331200401": {
+  "id": 331200401,
+  "name": "嫌なことばかりでも前へ進め",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "渕田 ひさ子 — Hisako Fuchita — ",
+  "unique": true,
+  "image": "BiancaAIcon.webp",
+  "effect": "スタイルの精神, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331200701": {
+  "id": 331200701,
+  "name": "こねこねこねこねハンバーグ！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "関根 しおり — Shiori Sekine — ",
+  "unique": true,
+  "image": "CathyAIcon.webp",
+  "effect": "スタイルの精神, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331200801": {
+  "id": 331200801,
+  "name": "結婚してくれよ！",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "芳岡 ユイ — Yui Yoshioka — ",
+  "unique": true,
+  "image": "CathyBIcon.webp",
+  "effect": "スタイルの体力, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331200901": {
+  "id": 331200901,
+  "name": "rockを奏でろ",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "岩沢 雅美 — Masami Iwasawa — ",
+  "unique": true,
+  "image": "CathyCIcon.webp",
+  "effect": "スタイルの力, 器用さ +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331201801": {
+  "id": 331201801,
+  "name": "黎明の魔術師",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "モナ — Mona — Morgana",
+  "unique": true,
+  "image": "EmaBIcon.webp",
+  "effect": "スタイルの器用さ, 運 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Dexterity",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Luck",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331201901": {
+  "id": 331201901,
+  "name": "慧眼の女教皇",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "クイーン — Queen — Makoto Niijima",
+  "unique": true,
+  "image": "EmaCIcon.webp",
+  "effect": "スタイルの力, 体力 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Power",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Toughness",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ },
+ "331202001": {
+  "id": 331202001,
+  "name": "揺るぎなき信念",
+  "rank": "SSR",
+  "pool": 1,
+  "battle_w": 2.5,
+  "item_w": 25.0,
+  "chara": "ヴァイオレット — Violet — Sumire Yoshizawa",
+  "unique": true,
+  "image": "EmaDIcon.webp",
+  "effect": "スタイルの精神, 知性 +20",
+  "effects": [
+   {
+    "category": "Ability",
+    "type": "Spirit",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   },
+   {
+    "category": "Ability",
+    "type": "Wisdom",
+    "value_type": "RealNumber",
+    "value": [
+     20,
+     0
+    ],
+    "skill": null
+   }
+  ]
+ }
+}

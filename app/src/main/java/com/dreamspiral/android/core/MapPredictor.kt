@@ -254,7 +254,10 @@ class MapPredictor(private val data: GameData) {
             val sel: FloorCandidate
             if (r.type == "FORK" || r.mapsByCand != null) {
                 isFork = true
-                cands = r.mapsByCand!!.entries.map { (k, v) -> FloorCandidate(k, v, r.mapV, data.walkL(v)) }
+                cands = r.candidates.map { t ->
+                    val mp = r.mapsByCand?.get(t) ?: r.mapSingle
+                    FloorCandidate(t, mp, r.mapV, data.walkL(mp))
+                }
                 si = if (r.selIdx in cands.indices) r.selIdx else 0
                 sel = cands[si]
             } else {
@@ -282,7 +285,7 @@ class MapPredictor(private val data: GameData) {
         }
 
         if (kind == "exit_only") {
-            val hardCap = 54
+            val hardCap = if (curFloor <= 0) 54 else (((curFloor - 1) / 5) + 1) * 5 - 1
             var exitFloor: Int? = null
             if (curFloor <= 0) {
                 var fl = 51
@@ -397,22 +400,6 @@ class MapPredictor(private val data: GameData) {
                 val before = idx
                 val r = predictFloor(s, idx, bossFloor, FORK_RATE_DEFAULT, bossFloor - 1, forkPolicy)
                 emit(bossFloor, before, r)
-            } else {
-                val bl = data.walkL("JEE02_Boss_001")
-                floors.add(
-                    FloorInfo(
-                        floor = bossFloor,
-                        type = "Boss",
-                        map = "JEE02_Boss_001",
-                        isFork = false,
-                        candidates = listOf(FloorCandidate("Boss", "JEE02_Boss_001", null, bl)),
-                        l = bl,
-                        selIdx = 0,
-                        nGates = data.walkGates("JEE02_Boss_001"),
-                        isEntry = false,
-                        consumed = 0
-                    )
-                )
             }
 
             var exitFloor: Int? = bossFloor

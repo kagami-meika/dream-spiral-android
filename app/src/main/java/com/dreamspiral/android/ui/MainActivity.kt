@@ -52,6 +52,7 @@ import com.dreamspiral.android.adb.AdbConnectionStatus
 import com.dreamspiral.android.adb.PairingGuideService
 import com.dreamspiral.android.core.AutoPlanRecord
 import com.dreamspiral.android.core.GameData
+import com.dreamspiral.android.core.RouteEngine
 import com.dreamspiral.android.overlay.MiniTrackerOverlayService
 
 class MainActivity : ComponentActivity() {
@@ -527,9 +528,12 @@ private fun DetailTab(st: MainUiState, vm: MainViewModel) {
         ) {
             Text("预计掉落明细", color = DsColors.TextPrimary, fontSize = 12.5.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(6.dp))
+            val activeFilters = RouteEngine.parseQuotaItems(st.quotaSpec).map { it.first }
+                .ifEmpty { RouteEngine.parseFilterItems(st.filterWords) }
             val shownHits = plan.hits.filter { h ->
                 val r = vm.engine.resolve(h.gv, h.fv, st.lang)
-                st.showLowRarity || r.rk2 == "SSR通用" || r.rk2 == "SSR专属"
+                val isFw = activeFilters.isNotEmpty() && vm.engine.dropFilterOk(h, activeFilters)
+                st.showLowRarity || r.rk2 == "SSR通用" || r.rk2 == "SSR专属" || isFw
             }
             shownHits.forEach { h ->
                 val r = vm.engine.resolve(h.gv, h.fv, st.lang)

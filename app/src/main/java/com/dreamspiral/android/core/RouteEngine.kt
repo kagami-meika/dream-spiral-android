@@ -237,6 +237,12 @@ class RouteEngine(private val data: GameData) {
         return mask
     }
 
+    fun dropFilterOk(hit: RawHit, items: List<FilterItem>): Boolean {
+        if (items.isEmpty()) return false
+        val r = resolve(hit.gv, hit.fv, "ja")
+        return fwMaskOf(hit.jpos, r.name, r.lid, items) != 0
+    }
+
     private data class StreamPrecomp(val ws: IntArray, val vv: IntArray, val pts: List<CandidatePoint>)
 
     private fun precomputeStream(s18: RngState, idx0: Int, scan: Int): StreamPrecomp {
@@ -477,7 +483,7 @@ class RouteEngine(private val data: GameData) {
 
         fun okSeq(prevQ: Int, curQ: Int): Boolean = !(prevQ == -1 && curQ == -1)
 
-        val scan = (maxFields / mset[0]) * (segMax + 1) * (18 * mset.last()) + 200
+        val scan = maxFields * (segMax + 1) * 18 + 200
         val (ws, vvAll, pts) = precomputeStream(s18, idx0, scan)
         val baseIdx = idx0 + 1
         val n1 = vvAll.size
@@ -711,14 +717,15 @@ class RouteEngine(private val data: GameData) {
 
         val useFastDom = !quotaMode && targetN <= 32
         val visitedFast = if (useFastDom) HashMap<Long, IntArray>(4096) else null
-        fun packKey(i2: Int, i14: Int): Long = (i2.toLong() shl 32) or (i14.toLong() and 0xFFFFFFFFL)
+        fun packKey(i2: Int, i14: Int, lastWasExit: Boolean): Long =
+            (i2.toLong() shl 32) or ((i14.toLong() and 0x7FFFFFFFL) shl 1) or (if (lastWasExit) 1L else 0L)
         if (useFastDom) {
             val arr = IntArray(targetN + 1) { Int.MAX_VALUE }
             arr[0] = 0
-            visitedFast!![packKey(idx0, idx14_0)] = arr
+            visitedFast!![packKey(idx0, idx14_0, false)] = arr
         }
         val visited = if (useFastDom) null else HashMap<Long, MutableList<ParetoEntry>>().apply {
-            put(packKey(idx0, idx14_0), mutableListOf(ParetoEntry(0, 0, 0L, 0, idx0)))
+            put(packKey(idx0, idx14_0, false), mutableListOf(ParetoEntry(0, 0, 0L, 0, idx0)))
         }
 
         val stepCache = RoundStepCache(idx0, baseIdx, n1, vvAll, maskA, useWhitelist, quotaReqs)
@@ -840,7 +847,7 @@ class RouteEngine(private val data: GameData) {
                 if (bestCost != null && f2Next > bestCost + margin) continue
 
                 val nfields = node.fields + op.p + 1 + op.q
-                val key2 = packKey(i2, mc.idx14)
+                val key2 = packKey(i2, mc.idx14, op.q == -1)
                 if (useFastDom) {
                     val gCap = min(got2, targetN)
                     val bestCosts = visitedFast!![key2]

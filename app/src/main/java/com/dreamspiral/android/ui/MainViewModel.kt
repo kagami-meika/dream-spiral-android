@@ -254,7 +254,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun stepRound(delta: Int) {
-        liveSession.stepRound(delta, liveSession.lastSnapshot)
+        liveSession.stepRound(delta, liveSession.lastSnapshot, _ui.value.turns)
         refreshHudOnly()
     }
 

@@ -346,7 +346,7 @@ class LiveTrackerSession {
         (lastSnapshot ?: planAnchor)?.let { advisor.observeRest(it, turns) }
     }
 
-    fun stepRound(delta: Int, current: LiveSnapshot?) {
+    fun stepRound(delta: Int, current: LiveSnapshot?, turns: Int = 1) {
         val segs = plan?.segs ?: return
         if (segs.isEmpty()) return
         val next = (roundIndex + delta).coerceIn(0, segs.size - 1)
@@ -356,7 +356,7 @@ class LiveTrackerSession {
             roundOriginFloor = 0
             saveCurrentProgress()
             advisor.reset()
-            current?.let { advisor.observeRest(it, 1) }
+            current?.let { advisor.observeRest(it, turns) }
         }
     }
 

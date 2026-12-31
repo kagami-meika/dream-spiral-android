@@ -10,9 +10,9 @@ data class RngState(val x: UInt, val y: UInt, val z: UInt, val w: UInt) {
     override fun toString(): String = "($x, $y, $z, $w)"
 
     companion object {
-        private const val STEP_10000: UInt = (0xFFFFFFFEu / 10000u) + 1u
-        private const val STEP_23: UInt = (0xFFFFFFFEu / 23u) + 1u
-        private const val STEP_32: UInt = (0xFFFFFFFEu / 32u) + 1u
+        private val STEP_10000: UInt = (0xFFFFFFFEu / 10000u) + 1u
+        private val STEP_23: UInt = (0xFFFFFFFEu / 23u) + 1u
+        private val STEP_32: UInt = (0xFFFFFFFEu / 32u) + 1u
 
         fun range(wi: UInt, min: Int, max: Int): Int {
             val r = (max - min).toUInt()

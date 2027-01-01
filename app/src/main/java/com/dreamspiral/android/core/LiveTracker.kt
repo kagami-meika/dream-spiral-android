@@ -198,9 +198,9 @@ class BossEnergyAdvisor {
     }
 
     companion object {
-        fun fights(a: FullAnchor, wins: Int = 0): Int {
+        fun fights(a: FullAnchor, wins: Int = 0, bossFloor: Int = 55): Int {
             var sc = a.sc ?: 0
-            val bossCleared = a.inMaze && (a.fieldNum >= 56 || (a.fieldNum == 55 && wins > 0))
+            val bossCleared = a.inMaze && (a.fieldNum > bossFloor || (a.fieldNum == bossFloor && wins > 0))
             if (bossCleared && sc > 0) sc--
             return (a.rc ?: 0) + sc
         }
@@ -223,8 +223,8 @@ class BossEnergyAdvisor {
             return energyBattles + hpBattles
         }
 
-        fun remainingHardCap(a: FullAnchor, wins: Int, energy: Int, hpPermille: Int, turns: Int): Int =
-            min(max(0, 20 - fights(a, wins)), vitalBattles(a.inMaze, energy, hpPermille, turns))
+        fun remainingHardCap(a: FullAnchor, wins: Int, energy: Int, hpPermille: Int, turns: Int, bossFloor: Int = 55): Int =
+            min(max(0, 20 - fights(a, wins, bossFloor)), vitalBattles(a.inMaze, energy, hpPermille, turns))
 
         fun shouldSaveRestForLater(energy: Int, turns: Int): Boolean =
             turns.coerceIn(1, 4) == 1 && energy in 1..7 && max(0, energy + 5 - 7) == 0
@@ -248,7 +248,7 @@ class BossEnergyAdvisor {
         }
     }
 
-    fun observeRest(snap: LiveSnapshot, turns: Int) {
+    fun observeRest(snap: LiveSnapshot, turns: Int, bossFloor: Int = 55) {
         if (!snap.anchor.inMaze) { reset(); return }
         if (snap.startTime > 0 && snap.startTime != restRunStartTime) {
             restRunStartTime = snap.startTime
@@ -256,40 +256,41 @@ class BossEnergyAdvisor {
             savedRest = false
             usedRest = false
         }
-        if (snap.anchor.fieldNum == 55 && snap.energy >= 0) {
+        if (snap.anchor.fieldNum == bossFloor && snap.energy >= 0) {
             if (lastBossEnergy >= 0 && snap.energy > lastBossEnergy) usedRest = true
             if (snap.wins == 0 && !usedRest && shouldSaveRestForLater(snap.energy, turns)) savedRest = true
             lastBossEnergy = snap.energy
         }
     }
 
-    fun evaluateBossTip(snap: LiveSnapshot, plannedPostQ: Int, turns: Int): BossTip? {
-        if (!snap.anchor.inMaze || snap.anchor.fieldNum != 55) return null
+    fun evaluateBossTip(snap: LiveSnapshot, plannedPostQ: Int, turns: Int, bossFloor: Int = 55): BossTip? {
+        if (!snap.anchor.inMaze || snap.anchor.fieldNum != bossFloor) return null
         val en = snap.energy
+        val nextF = bossFloor + 1
         return if (snap.wins == 0) {
             when {
                 en >= 0 && !usedRest && (savedRest || shouldSaveRestForLater(en, turns)) ->
-                    BossTip("55F 剩 $en 点能量：先打首领，别先补 +5", "当前 1T 清场先吃 +5 会被首领战直接耗光，打完再补。", "warn")
+                    BossTip("${bossFloor}F 剩 $en 点能量：先打首领，别先补 +5", "当前 1T 清场先吃 +5 会被首领战直接耗光，打完再补。", "warn")
                 en >= 0 && plannedPostQ > 0 ->
-                    BossTip("55F 首领层（能量 $en）：换主力队打 BOSS", "打完首领后还需推进 $plannedPostQ 战。", "info")
+                    BossTip("${bossFloor}F 首领层（能量 $en）：换主力队打 BOSS", "打完首领后还需推进 $plannedPostQ 战。", "info")
                 else ->
-                    BossTip("55F 首领层：换主力队打 BOSS", "本轮首领后无后续场次，打完直接撤退。", "info")
+                    BossTip("${bossFloor}F 首领层：换主力队打 BOSS", "本轮首领后无后续场次，打完直接撤退。", "info")
             }
         } else {
             when {
                 plannedPostQ > 0 && usedRest ->
-                    BossTip("55F 首领已击破（已吃 +5）", "继续前往 56F+ 完成剩余 $plannedPostQ 战。", "ok")
+                    BossTip("${bossFloor}F 首领已击破（已吃 +5）", "继续前往 ${nextF}F+ 完成剩余 $plannedPostQ 战。", "ok")
                 plannedPostQ > 0 ->
-                    BossTip("55F 首领已击破：现在补 +5 再继续", "本轮后置还需 $plannedPostQ 战，补完休息点再进 56F。", "warn")
+                    BossTip("${bossFloor}F 首领已击破：现在补 +5 再继续", "本轮后置还需 $plannedPostQ 战，补完休息点再进 ${nextF}F。", "warn")
                 else ->
-                    BossTip("55F 首领已击破：本轮到此结束，可撤退", "核对掉落后即可退出迷宫。", "ok")
+                    BossTip("${bossFloor}F 首领已击破：本轮到此结束，可撤退", "核对掉落后即可退出迷宫。", "ok")
             }
         }
     }
 }
 
 class LiveTrackerSession {
-    private data class PlanProgress(val roundIndex: Int, val baseFights: Int, val originFloor: Int)
+    private data class PlanProgress(val roundIndex: Int, val baseFights: Int, val originFloor: Int, val init0BaseFights: Int, val init0OriginFloor: Int)
     private val planProgress = HashMap<String, PlanProgress>()
 
     var plan: AutoPlanRecord? = null
@@ -300,9 +301,14 @@ class LiveTrackerSession {
         private set
     var roundOriginFloor: Int = 0
         private set
+    private var init0BaseFights: Int = 0
+    private var init0OriginFloor: Int = 0
     var lastSnapshot: LiveSnapshot? = null
         private set
     val advisor = BossEnergyAdvisor()
+
+    fun currentBossFloor(): Int =
+        plan?.mapMeta?.getOrNull(roundIndex)?.floors?.firstOrNull { it.type == "Boss" }?.floor ?: 55
 
     private fun planKey(p: AutoPlanRecord): String =
         p.segs.joinToString(";") { "${it.m}:${it.p}:${it.q}" }
@@ -310,7 +316,7 @@ class LiveTrackerSession {
     private fun saveCurrentProgress() {
         val p = plan ?: return
         if (p.segs.isNotEmpty()) {
-            planProgress[planKey(p)] = PlanProgress(roundIndex, roundBaseFights, roundOriginFloor)
+            planProgress[planKey(p)] = PlanProgress(roundIndex, roundBaseFights, roundOriginFloor, init0BaseFights, init0OriginFloor)
         }
     }
 
@@ -321,6 +327,8 @@ class LiveTrackerSession {
             roundIndex = 0
             roundBaseFights = 0
             roundOriginFloor = 0
+            init0BaseFights = 0
+            init0OriginFloor = 0
             advisor.reset()
             return
         }
@@ -331,19 +339,26 @@ class LiveTrackerSession {
             roundIndex = saved.roundIndex.coerceIn(0, newPlan.segs.size)
             roundBaseFights = saved.baseFights
             roundOriginFloor = saved.originFloor
+            init0BaseFights = saved.init0BaseFights
+            init0OriginFloor = saved.init0OriginFloor
         } else {
             roundIndex = 0
             if (planStartedInMaze && planAnchor?.anchor?.inMaze == true) {
-                roundBaseFights = BossEnergyAdvisor.fights(planAnchor.anchor, planAnchor.wins)
+                val bf = currentBossFloor()
+                roundBaseFights = BossEnergyAdvisor.fights(planAnchor.anchor, planAnchor.wins, bf)
                 roundOriginFloor = planAnchor.anchor.fieldNum
+                init0BaseFights = roundBaseFights
+                init0OriginFloor = roundOriginFloor
             } else {
                 roundBaseFights = 0
                 roundOriginFloor = 0
+                init0BaseFights = 0
+                init0OriginFloor = 0
             }
             saveCurrentProgress()
         }
         advisor.reset()
-        (lastSnapshot ?: planAnchor)?.let { advisor.observeRest(it, turns) }
+        (lastSnapshot ?: planAnchor)?.let { advisor.observeRest(it, turns, currentBossFloor()) }
     }
 
     fun stepRound(delta: Int, current: LiveSnapshot?, turns: Int = 1) {
@@ -352,11 +367,16 @@ class LiveTrackerSession {
         val next = (roundIndex + delta).coerceIn(0, segs.size - 1)
         if (next != roundIndex) {
             roundIndex = next
-            roundBaseFights = 0
-            roundOriginFloor = 0
+            if (next == 0) {
+                roundBaseFights = init0BaseFights
+                roundOriginFloor = init0OriginFloor
+            } else {
+                roundBaseFights = 0
+                roundOriginFloor = 0
+            }
             saveCurrentProgress()
             advisor.reset()
-            current?.let { advisor.observeRest(it, turns) }
+            current?.let { advisor.observeRest(it, turns, currentBossFloor()) }
         }
     }
 
@@ -373,7 +393,7 @@ class LiveTrackerSession {
             advisor.reset()
         }
         lastSnapshot = fresh
-        advisor.observeRest(fresh, turns)
+        advisor.observeRest(fresh, turns, currentBossFloor())
     }
 
     fun buildHud(
@@ -393,8 +413,9 @@ class LiveTrackerSession {
             )
         }
         val a = snap.anchor
+        val activeBossFloor = currentBossFloor()
         val vital = BossEnergyAdvisor.vitalBattles(a.inMaze, snap.energy, snap.minHpPermille, turns)
-        val hardCap = BossEnergyAdvisor.remainingHardCap(a, snap.wins, snap.energy, snap.minHpPermille, turns)
+        val hardCap = BossEnergyAdvisor.remainingHardCap(a, snap.wins, snap.energy, snap.minHpPermille, turns, activeBossFloor)
         val floorTxt = if (a.inMaze) "${a.fieldNum}F（迷宫内）" else "${if (a.fieldNum > 0) a.fieldNum else 51}F（迷宫外）"
         val rateTxt = if (a.inMaze && snap.rate > 0) " · ${snap.rate}x" else ""
         val encTxt = if (a.encDist != null) " · 暗雷 %.0f/%s".format(a.encDist, a.nextEnc?.let { "%.0f".format(it) } ?: "—") else ""
@@ -439,7 +460,8 @@ class LiveTrackerSession {
             else -> "道中 ${seg.p} → BOSS"
         }
         val roundTitle = "第 ${roundIndex + 1}/${curPlan.segs.size} 轮 · ${seg.m}x · $segSummary"
-        val curFights = if (a.inMaze) BossEnergyAdvisor.fights(a, snap.wins) else 0
+        val hudBossFloor = meta?.floors?.firstOrNull { it.type == "Boss" }?.floor ?: activeBossFloor
+        val curFights = if (a.inMaze) BossEnergyAdvisor.fights(a, snap.wins, hudBossFloor) else 0
         val deltaFights = max(0, curFights - roundBaseFights)
 
         var remainingPlanned = 0
@@ -456,15 +478,15 @@ class LiveTrackerSession {
             }
             else -> {
                 val remPre = max(0, seg.p - deltaFights)
-                val bossDone = a.fieldNum > 55 || (a.fieldNum == 55 && snap.wins > 0)
+                val bossDone = a.fieldNum > hudBossFloor || (a.fieldNum == hudBossFloor && snap.wins > 0)
                 if (!bossDone) {
                     if (remPre > 0) {
                         remainingPlanned = remPre + 1 + seg.q
-                        "道中剩余 $remPre 战 → 55F BOSS（已打 $deltaFights/${seg.p}）"
+                        "道中剩余 $remPre 战 → ${hudBossFloor}F BOSS（已打 $deltaFights/${seg.p}）"
                     } else {
                         nextIsBoss = true
                         remainingPlanned = 1 + seg.q
-                        if (a.fieldNum == 55) "已到 55F：直接打 BOSS" else "道中已够，直奔 55F 打 BOSS"
+                        if (a.fieldNum == hudBossFloor) "已到 ${hudBossFloor}F：直接打 BOSS" else "道中已够，直奔 ${hudBossFloor}F 打 BOSS"
                     }
                 } else {
                     val postDone = max(0, deltaFights - seg.p)
@@ -485,18 +507,17 @@ class LiveTrackerSession {
             val plan2d = engine.computeFloorBattlePlan(preFl, remP, aEff, bEff, remEnc)
             val targetFloor = if (a.inMaze) a.fieldNum else 51
             meta.floors.firstOrNull { it.floor == targetFloor }?.let {
-                curAction = describeFloor(it, meta, seg, plan2d, engine, data, lang)
+                curAction = describeFloor(it, meta, seg, plan2d, engine, data, lang, hudBossFloor)
             }
             meta.floors.firstOrNull { it.floor == targetFloor + 1 }?.let {
-                nextHint = "下层 " + describeFloor(it, meta, seg, plan2d, engine, data, lang)
+                nextHint = "下层 " + describeFloor(it, meta, seg, plan2d, engine, data, lang, hudBossFloor)
             }
         }
 
-        val hudBossFloor = meta?.floors?.firstOrNull { it.type == "Boss" }?.floor ?: 55
         val curBossDone = a.inMaze && seg.q >= 0 && (a.fieldNum > hudBossFloor || (a.fieldNum == hudBossFloor && snap.wins > 0))
         val nextDrops = findNextDrops(curPlan, roundIndex + 1, a.inMaze, deltaFights, seg.p, curBossDone, engine, lang, showLowRarity)
-        val drift = detectDrift(roundBaseFights, roundOriginFloor, snap, meta, seg)
-        val bossTip = if (seg.q >= 0) advisor.evaluateBossTip(snap, max(0, seg.q), turns) else null
+        val drift = detectDrift(roundBaseFights, roundOriginFloor, snap, meta, seg, hudBossFloor)
+        val bossTip = if (seg.q >= 0) advisor.evaluateBossTip(snap, max(0, seg.q), turns, hudBossFloor) else null
         val alert = if (drift != null) LiveNotice(drift, "err") else BossEnergyAdvisor.evaluateLastBattleNotice(snap, remainingPlanned, nextIsBoss, vital)
 
         return LiveHudState(
@@ -512,16 +533,16 @@ class LiveTrackerSession {
         )
     }
 
-    private fun detectDrift(baseFights: Int, originFloor: Int, now: LiveSnapshot, meta: SegmentMapMeta?, seg: SegSpec): String? {
+    private fun detectDrift(baseFights: Int, originFloor: Int, now: LiveSnapshot, meta: SegmentMapMeta?, seg: SegSpec, bossFloor: Int = 55): String? {
         if (!now.anchor.inMaze) return null
         if (now.rate > 0 && now.rate != seg.m) return "倍率不符：当前 ${now.rate}x，方案要求 ${seg.m}x"
         if (originFloor > 0 && now.anchor.fieldNum < originFloor) return "楼层回退：当前 ${now.anchor.fieldNum}F"
         meta?.exitFloor?.let { ef -> if (now.anchor.fieldNum > ef) return "已超过本轮撤退层 ${ef}F" }
-        val delta = BossEnergyAdvisor.fights(now.anchor, now.wins) - baseFights
+        val delta = BossEnergyAdvisor.fights(now.anchor, now.wins, bossFloor) - baseFights
         val totalMobs = seg.p + max(0, seg.q)
         if (delta < 0) return "战斗计数回退，请重新读档"
         if (delta > totalMobs) return "道中场次超出：已打 $delta 战，上限 $totalMobs 战"
-        if (seg.q >= 0 && now.anchor.fieldNum >= 55 && delta < seg.p) return "已到 ${now.anchor.fieldNum}F 但道中不足：$delta/${seg.p} 战"
+        if (seg.q >= 0 && now.anchor.fieldNum >= bossFloor && delta < seg.p) return "已到 ${now.anchor.fieldNum}F 但道中不足：$delta/${seg.p} 战"
         return null
     }
 
@@ -605,7 +626,7 @@ class LiveTrackerSession {
 
     private fun describeFloor(
         f: FloorInfo, meta: SegmentMapMeta, seg: SegSpec,
-        plan: FloorBattlePlan, engine: RouteEngine, data: GameData, lang: String
+        plan: FloorBattlePlan, engine: RouteEngine, data: GameData, lang: String, bossFloor: Int = 55
     ): String {
         val typeCn = GameData.mapTypeCn(f.type).replace("图", "")
         val norm = GameData.normType(f.type)
@@ -616,7 +637,7 @@ class LiveTrackerSession {
             parts.add("分岔选第 ${f.selIdx + 1} 项(${GameData.mapTypeCn(sel.type)})" + if (!ev.isNullOrEmpty()) "「$ev」" else "")
         }
         when (norm) {
-            "Boss" -> parts.add(if (seg.q > 0) "打 BOSS 后继续 56F+" else "打 BOSS 后撤退")
+            "Boss" -> parts.add(if (seg.q > 0) "打 BOSS 后继续 ${bossFloor + 1}F+" else "打 BOSS 后撤退")
             "MonsterHouse" -> {
                 val (sOn, sTot) = data.symbolsOf(f.map)
                 parts.add(if (sTot > 0) "怪屋无暗雷（最少 $sOn 战 / 最多 $sTot 战）" else "怪屋无暗雷")
@@ -625,7 +646,7 @@ class LiveTrackerSession {
                 val (cap, capKind) = engine.floorCap(f)
                 if (cap != null) parts.add("上限 $cap 战($capKind)")
                 if (plan.topupFloor == f.floor && plan.topupN > 0) parts.add("本层绕路补约 ${plan.topupN} 战")
-                if (f.floor >= 56 && seg.q > 0) parts.add("BOSS 后补足 ${seg.q} 战")
+                if (f.floor > bossFloor && seg.q > 0) parts.add("BOSS 后补足 ${seg.q} 战")
                 if (parts.isEmpty()) parts.add("正常推进")
             }
         }

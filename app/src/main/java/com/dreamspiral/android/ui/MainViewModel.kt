@@ -109,7 +109,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun setTurns(t: Int) {
-        _ui.update { it.copy(turns = t.coerceIn(1, 4)) }
+        val clamped = t.coerceIn(1, 4)
+        _ui.update { it.copy(turns = clamped) }
+        liveSession.lastSnapshot?.let { liveSession.advisor.observeRest(it, clamped, liveSession.currentBossFloor()) }
         refreshHudOnly()
     }
 
@@ -189,9 +191,13 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             _ui.update { it.copy(statusText = "缺少 assets/data/*.json 数据文件，请按 README 复制") }
             return
         }
+        val st = _ui.value
+        if (st.quotaSpec.isNotBlank() && RouteEngine.parseQuotaItems(st.quotaSpec).isEmpty()) {
+            _ui.update { it.copy(statusText = "配额格式无效，请检查输入（示例：专属:1, 暴击:2）") }
+            return
+        }
         searchJob?.cancel()
         cancelFlag = AtomicBoolean(false)
-        val st = _ui.value
         val targetN = st.targetN.toIntOrNull()?.coerceAtLeast(1) ?: 1
         val maxFields = st.maxFields.toIntOrNull()?.coerceIn(10, 600) ?: 120
         val segMax = st.segMax.toIntOrNull()?.coerceIn(10, 24) ?: 20

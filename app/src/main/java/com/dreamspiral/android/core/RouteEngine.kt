@@ -222,7 +222,15 @@ class RouteEngine(private val data: GameData) {
 
     private fun fwMaskOf(jpos: Int, nmJa: String, lid: Int?, fw: List<FilterItem>): Int {
         if (fw.isEmpty()) return 0
-        val nms = if (lid != null) data.namesAll(lid).ifEmpty { listOf(nmJa) } else listOf(nmJa)
+        val nms = if (lid != null) {
+            data.namesAll(lid).ifEmpty { listOf(nmJa) }
+        } else {
+            val list = ArrayList<String>(3)
+            list.add("专属")
+            list.add("SSR专属")
+            if (nmJa.isNotEmpty() && nmJa !in list) list.add(nmJa)
+            list
+        }
         var mask = 0
         for (k in fw.indices) {
             val it = fw[k]
@@ -309,10 +317,13 @@ class RouteEngine(private val data: GameData) {
             val o = i - baseIdx
             if (o >= n1) return SimState(i, got, flt, fmk, true)
             if (vv[o] < rate) {
-                val go = if (o + 1 < n1) o + 1 else n1 - 1
-                val g = vv[go]
+                if (o + 1 >= n1) return SimState(i, got, flt, fmk, true)
+                val g = vv[o + 1]
                 i += 1
-                if (g < ownThreshold) i += 1
+                if (g < ownThreshold) {
+                    if (o + 2 >= n1) return SimState(i, got, flt, fmk, true)
+                    i += 1
+                }
                 val mk = maskA[o]
                 when {
                     quotaReqs != null -> if (mk != 0) { flt += 1; fmk = addQuotaMask(fmk, mk, quotaReqs) }
@@ -380,7 +391,9 @@ class RouteEngine(private val data: GameData) {
 
     private data class ParetoEntry(val got: Int, val fpts: Int, val fmk: Long, val cost: Int, val idx: Int) {
         fun dominates(v: ParetoEntry, qCount: Int): Boolean =
-            got >= v.got && fpts >= v.fpts && quotaDominates(fmk, v.fmk, qCount) && cost <= v.cost && idx >= v.idx
+            got >= v.got &&
+                (if (qCount > 0) quotaDominates(fmk, v.fmk, qCount) else fpts >= v.fpts) &&
+                cost <= v.cost && idx >= v.idx
     }
 
     private class SegLink(val seg: SegSpec, val prev: SegLink?, val count: Int) {
@@ -395,9 +408,13 @@ class RouteEngine(private val data: GameData) {
         }
     }
 
-    private data class BossMapTemplate(
-        val chainOk: Boolean, val postOk: Boolean, val idx14: Int, val s14: RngState, val exitFloor: Int?,
-        val prePMin: Int, val prePFree: Int, val preSupMax: Int?, val sSymPre: Int,
+    private data class BossPreTemplate(
+        val chainOk: Boolean, val bossIdx14: Int, val bossS14: RngState, val bossFloor: Int,
+        val prePMin: Int, val prePFree: Int, val preSupMax: Int?, val sSymPre: Int
+    )
+
+    private data class BossPostTemplate(
+        val postOk: Boolean, val idx14: Int, val s14: RngState, val exitFloor: Int?,
         val postPMin: Int, val postPFree: Int, val postSupMax: Int?, val sSymPost: Int
     )
 
@@ -481,6 +498,13 @@ class RouteEngine(private val data: GameData) {
         for (p in 1..segMax) for (m in mset) segOpts.add(SegSpec(p, -1, m))
         segOpts.sortWith(compareBy<SegSpec> { it.m }.thenBy { it.p }.thenBy { it.q })
 
+        val firstOpts: List<SegSpec>? = if (floor0 > 0 && floor0 % 5 == 0) {
+            val opts = ArrayList<SegSpec>()
+            for (q in 0 until segMax) for (m in mset) opts.add(SegSpec(0, q, m))
+            opts.sortWith(compareBy<SegSpec> { it.m }.thenBy { it.p }.thenBy { it.q })
+            opts
+        } else null
+
         fun okSeq(prevQ: Int, curQ: Int): Boolean = !(prevQ == -1 && curQ == -1)
 
         val scan = maxFields * (segMax + 1) * 18 + 200
@@ -515,7 +539,8 @@ class RouteEngine(private val data: GameData) {
             return AutoRouteResult(false, "当前生命石上限内仅找到 ${pidxTarget.size} 个目标，不足 $targetN 个", modelConfidence = model.confidence, gated = gated)
         }
 
-        val bossMemo = HashMap<Triple<Int, Int, Int>, BossMapTemplate>()
+        val bossPreMemo = HashMap<Pair<Int, Int>, BossPreTemplate>()
+        val bossPostMemo = HashMap<Triple<Int, Int, Int>, BossPostTemplate>()
         val exitMemo = HashMap<Triple<Int, Int, Int>, MapCheckResult>()
 
         fun symOfFloors(fls: List<FloorInfo>): Int {
@@ -524,39 +549,48 @@ class RouteEngine(private val data: GameData) {
             return sum
         }
 
-        fun getBossTemplate(i14: Int, q: Int, curFloor: Int, curS: RngState): BossMapTemplate {
-            val qClamped = max(0, q)
-            val key = Triple(i14, qClamped, curFloor)
-            bossMemo[key]?.let { return it }
-            val chain = mp.advanceSegment(curS, i14, curFloor, "boss", 0, qClamped, model, "min", if (curFloor > 0) map0 else null)
+        fun getBossPreTemplate(i14: Int, curFloor: Int, curS: RngState): BossPreTemplate {
+            val key = i14 to curFloor
+            bossPreMemo[key]?.let { return it }
+            val chain = mp.advanceSegment(curS, i14, curFloor, "boss", 0, 0, model, "min", if (curFloor > 0) map0 else null)
             val tmpl = if (chain.infeasible != null) {
-                BossMapTemplate(false, false, i14, curS, null, 0, 0, null, 0, 0, 0, null, 0)
+                BossPreTemplate(false, i14, curS, 55, 0, 0, null, 0)
             } else {
                 val bud = eb.computeSegmentBudget(chain, model)
                 val pb = bud.pre
-                val qb = bud.post
                 var sSymPre = 0
-                var sSymPost = 0
-                var seenBoss = false
+                var bossFloor = chain.exitFloor ?: 55
                 for (f in chain.floors) {
-                    if (f.type == "Boss") { seenBoss = true; continue }
-                    val wl = data.walkData[f.map] ?: continue
-                    if (seenBoss) sSymPost += wl.nSymbolsOnPath else sSymPre += wl.nSymbolsOnPath
+                    if (f.type == "Boss") { bossFloor = f.floor; break }
+                    data.walkData[f.map]?.let { sSymPre += it.nSymbolsOnPath }
                 }
-                val postOk = qClamped <= 0 || (qb != null && (qClamped - sSymPost) >= qb.pMin && (qb.supplyMax == null || qClamped <= qb.supplyMax))
-                BossMapTemplate(true, postOk, chain.idx14, chain.s14, chain.exitFloor, pb.pMin, pb.pFree, pb.supplyMax, sSymPre, qb?.pMin ?: 0, qb?.pFree ?: 0, qb?.supplyMax, sSymPost)
+                BossPreTemplate(true, chain.idx14, chain.s14, bossFloor, pb.pMin, pb.pFree, pb.supplyMax, sSymPre)
             }
-            bossMemo[key] = tmpl
+            bossPreMemo[key] = tmpl
             return tmpl
         }
 
-        fun mapCheck(i14: Int, kind: String, p: Int, q: Int, curFloor: Int, curS: RngState): MapCheckResult {
-            if (kind == "boss") {
-                val tmpl = getBossTemplate(i14, q, curFloor, curS)
-                if (!tmpl.chainOk || !tmpl.postOk) return MapCheckResult(false, i14, 0, 0, 0, 0, null, 0, 0, curS)
-                val okp = (p - tmpl.sSymPre) >= tmpl.prePMin && (tmpl.preSupMax == null || p <= tmpl.preSupMax)
-                return MapCheckResult(okp, tmpl.idx14, tmpl.prePMin, tmpl.prePFree, tmpl.postPMin, tmpl.postPFree, tmpl.exitFloor, tmpl.sSymPre, tmpl.sSymPost, tmpl.s14)
+        fun getBossPostTemplate(pre: BossPreTemplate, q: Int): BossPostTemplate {
+            val qClamped = max(0, q)
+            if (qClamped == 0) {
+                return BossPostTemplate(true, pre.bossIdx14, pre.bossS14, pre.bossFloor, 0, 0, null, 0)
             }
+            val key = Triple(pre.bossIdx14, pre.bossFloor, qClamped)
+            bossPostMemo[key]?.let { return it }
+            val postChain = mp.advancePostBoss(pre.bossS14, pre.bossIdx14, pre.bossFloor, qClamped, model, "min")
+            val tmpl = if (postChain.infeasible != null) {
+                BossPostTemplate(false, pre.bossIdx14, pre.bossS14, null, 0, 0, null, 0)
+            } else {
+                val qb = eb.computePartBudget(postChain.floors, model)
+                val sSymPost = symOfFloors(postChain.floors)
+                val postOk = (qClamped - sSymPost) >= qb.pMin && (qb.supplyMax == null || qClamped <= qb.supplyMax)
+                BossPostTemplate(postOk, postChain.idx14, postChain.s14, postChain.exitFloor, qb.pMin, qb.pFree, qb.supplyMax, sSymPost)
+            }
+            bossPostMemo[key] = tmpl
+            return tmpl
+        }
+
+        fun checkExit(i14: Int, p: Int, curFloor: Int, curS: RngState): MapCheckResult {
             val ekey = Triple(i14, p, curFloor)
             exitMemo[ekey]?.let { return it }
             val chain = mp.advanceSegment(curS, i14, curFloor, "exit_only", p, 0, model, "min", if (curFloor > 0) map0 else null)
@@ -746,6 +780,8 @@ class RouteEngine(private val data: GameData) {
         val preState = arrayOfNulls<SimState>(segMax + 2)
         val postState = arrayOfNulls<SimState>(segMax + 2)
         val postQ = IntArray(segMax + 2)
+        val bossQCache = arrayOfNulls<BossPostTemplate>(segMax + 2)
+        val exitPCache = arrayOfNulls<MapCheckResult>(segMax + 2)
         val scanEndIdx = idx0 + scan
 
         val foundPlans = ArrayList<AutoPlanRecord>()
@@ -798,22 +834,43 @@ class RouteEngine(private val data: GameData) {
             }
 
             val prevQ = node.segs?.seg?.q ?: Int.MIN_VALUE
-            val bossBase = getBossTemplate(node.curI14, 0, node.curFloor, node.curS)
-            val minBossP = if (bossBase.chainOk) bossBase.prePMin + bossBase.sSymPre else Int.MAX_VALUE
-            val maxBossP = if (bossBase.chainOk) (bossBase.preSupMax ?: segMax) else -1
+            val bossPre = getBossPreTemplate(node.curI14, node.curFloor, node.curS)
+            val minBossP = if (bossPre.chainOk) bossPre.prePMin + bossPre.sSymPre else Int.MAX_VALUE
+            val maxBossP = if (bossPre.chainOk) (bossPre.preSupMax ?: segMax) else -1
+            bossQCache.fill(null)
+            exitPCache.fill(null)
             var lastM = -1
             var preComputed = 0
+            val curOpts = if (node.segs == null && firstOpts != null) firstOpts else segOpts
 
-            for (op in segOpts) {
+            for (op in curOpts) {
                 if (prevQ != Int.MIN_VALUE && !okSeq(prevQ, op.q)) continue
                 val ncost = node.cost + op.m
                 if (ncost > maxFields) break
                 if (bestCost != null && ncost > bestCost + margin) break
                 if (op.q >= 0 && (op.p < minBossP || op.p > maxBossP)) continue
 
-                val kind = if (op.q == -1) "exit_only" else "boss"
-                val mc = mapCheck(node.curI14, kind, op.p, op.q, node.curFloor, node.curS)
-                if (!mc.ok) continue
+                val nextI14: Int
+                val nextS14: RngState
+                if (op.q == -1) {
+                    var mc = exitPCache[op.p]
+                    if (mc == null) {
+                        mc = checkExit(node.curI14, op.p, node.curFloor, node.curS)
+                        exitPCache[op.p] = mc
+                    }
+                    if (!mc.ok) continue
+                    nextI14 = mc.idx14
+                    nextS14 = mc.s14
+                } else {
+                    var bp = bossQCache[op.q]
+                    if (bp == null) {
+                        bp = getBossPostTemplate(bossPre, op.q)
+                        bossQCache[op.q] = bp
+                    }
+                    if (!bp.postOk) continue
+                    nextI14 = bp.idx14
+                    nextS14 = bp.s14
+                }
 
                 if (op.m != lastM) {
                     lastM = op.m
@@ -849,6 +906,7 @@ class RouteEngine(private val data: GameData) {
                     }
                 }
 
+                if (simRes.hitEnd) continue
                 val i2 = simRes.idx
                 if (i2 >= scanEndIdx) continue
 
@@ -863,7 +921,7 @@ class RouteEngine(private val data: GameData) {
                 if (bestCost != null && f2Next > bestCost + margin) continue
 
                 val nfields = node.fields + op.p + 1 + op.q
-                val key2 = packKey(i2, mc.idx14, op.q == -1)
+                val key2 = packKey(i2, nextI14, op.q == -1)
                 if (useFastDom) {
                     val gCap = min(got2, targetN)
                     val bestCosts = visitedFast!![key2]
@@ -891,7 +949,7 @@ class RouteEngine(private val data: GameData) {
                 }
 
                 val nextSegs = SegLink(op, node.segs, (node.segs?.count ?: 0) + 1)
-                heap.add(ArNode(f2Next, nfields + hf2, ncost, nfields, i2, mc.idx14, 0, got2, fpts2, fmk2, nextSegs, mc.s14, cnt++))
+                heap.add(ArNode(f2Next, nfields + hf2, ncost, nfields, i2, nextI14, 0, got2, fpts2, fmk2, nextSegs, nextS14, cnt++))
             }
         }
         if (!cancelled && nodeBudget > 0 && !budgetExceeded && foundPlans.isNotEmpty()) {

@@ -128,36 +128,40 @@ class GameData(context: Context) {
                 val keys = obj.keys()
                 while (keys.hasNext()) {
                     val k = keys.next()
-                    val el = obj.getJSONObject(k)
-                    val id = if (el.has("id")) el.getInt("id") else k.toInt()
-                    val nameJa = el.optString("name", "id$id")
-                    val rank = el.optString("rank", "R")
-                    val pool = el.optInt("pool", 0)
-                    val bw = el.optDouble("battle_w", 0.0)
-                    val iw = el.optDouble("item_w", 0.0)
-                    val charaRaw = if (el.has("chara") && !el.isNull("chara")) el.optString("chara", "") else ""
-                    val chara = charaRaw.trim().trimEnd('—', ' ').ifEmpty { null }
-                    val unique = el.optBoolean("unique", false)
-                    val eff = el.optString("effect", "")
-                    val nameCn = cnMap[k].orEmpty()
-                    val effCn = effCnMap[k].orEmpty()
+                    try {
+                        val el = obj.optJSONObject(k) ?: continue
+                        val id = if (el.has("id")) el.getInt("id") else k.toInt()
+                        val nameJa = el.optString("name", "id$id")
+                        val rank = el.optString("rank", "R")
+                        val pool = el.optInt("pool", 0)
+                        val bw = el.optDouble("battle_w", 0.0)
+                        val iw = el.optDouble("item_w", 0.0)
+                        val charaRaw = if (el.has("chara") && !el.isNull("chara")) el.optString("chara", "") else ""
+                        val chara = charaRaw.trim().trimEnd('—', ' ').ifEmpty { null }
+                        val unique = el.optBoolean("unique", false)
+                        val eff = el.optString("effect", "")
+                        val nameCn = cnMap[k].orEmpty()
+                        val effCn = effCnMap[k].orEmpty()
 
-                    abilities[id] = AbilityInfo(
-                        id = id,
-                        nameJa = nameJa,
-                        nameCn = nameCn,
-                        rank = rank,
-                        pool = pool,
-                        battleWeight = bw,
-                        itemWeight = iw,
-                        chara = chara,
-                        isUnique = unique,
-                        effect = eff,
-                        effectCn = effCn
-                    )
-                    if (!unique) {
-                        generalWeights.add(id to bw)
-                        total += bw
+                        abilities[id] = AbilityInfo(
+                            id = id,
+                            nameJa = nameJa,
+                            nameCn = nameCn,
+                            rank = rank,
+                            pool = pool,
+                            battleWeight = bw,
+                            itemWeight = iw,
+                            chara = chara,
+                            isUnique = unique,
+                            effect = eff,
+                            effectCn = effCn
+                        )
+                        if (!unique) {
+                            generalWeights.add(id to bw)
+                            total += bw
+                        }
+                    } catch (e: Throwable) {
+                        warnings.add("latent_ability_map.json[$k]: ${e.message}")
                     }
                 }
                 generalWeights.sortBy { it.first }

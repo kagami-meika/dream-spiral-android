@@ -440,6 +440,76 @@ class MapPredictor(private val data: GameData) {
         }
     }
 
+    fun advancePostBoss(
+        s14AfterBoss: RngState,
+        idx14AfterBoss: Int,
+        bossFloor: Int,
+        q: Int,
+        model: EncounterModel = data.model,
+        forkPolicy: String = "min"
+    ): SegmentChain {
+        if (q <= 0) {
+            return SegmentChain("boss", 0, 0, emptyList(), bossFloor, s14AfterBoss, idx14AfterBoss, 0, null)
+        }
+        var s = s14AfterBoss
+        var idx = idx14AfterBoss
+        val floors = ArrayList<FloorInfo>()
+        var infeasible: String? = null
+        var acc = 0
+        var fl = bossFloor + 1
+        val hardCap = bossFloor + 4
+        var exitFloor: Int? = bossFloor
+        while (fl <= hardCap) {
+            val before = idx
+            val r = predictFloor(s, idx, fl, FORK_RATE_DEFAULT, fl - 1, forkPolicy)
+            val isFork: Boolean
+            val cands: List<FloorCandidate>
+            val si: Int
+            val sel: FloorCandidate
+            if (r.type == "FORK" || r.mapsByCand != null) {
+                isFork = true
+                cands = r.candidates.map { t ->
+                    val mp = r.mapsByCand?.get(t) ?: r.mapSingle
+                    FloorCandidate(t, mp, r.mapV, data.walkL(mp))
+                }
+                si = if (r.selIdx in cands.indices) r.selIdx else 0
+                sel = cands[si]
+            } else {
+                isFork = false
+                si = 0
+                sel = FloorCandidate(r.type, r.mapSingle, r.mapV, data.walkL(r.mapSingle))
+                cands = listOf(sel)
+            }
+            floors.add(
+                FloorInfo(
+                    floor = fl,
+                    type = sel.type,
+                    map = sel.map,
+                    isFork = isFork,
+                    candidates = cands,
+                    l = sel.l,
+                    selIdx = si,
+                    nGates = data.walkGates(sel.map),
+                    isEntry = false,
+                    consumed = r.idx - before
+                )
+            )
+            s = r.s
+            idx = r.idx
+            val sup = data.floorSupply(sel.type, sel.map, model)
+            if (sup == null) { exitFloor = fl; break }
+            acc += sup
+            exitFloor = fl
+            if (acc >= q) break
+            if (fl >= hardCap) {
+                infeasible = "Q=$q 超出后置层供给上界"
+                break
+            }
+            fl++
+        }
+        return SegmentChain("boss", 0, q, floors, exitFloor, s, idx, idx - idx14AfterBoss, infeasible)
+    }
+
     private fun entryScore(d: JSONObject): Int {
         var s = 0
         if (d.optString("_currentFieldLabel", "").startsWith("JEE")) s += 1000

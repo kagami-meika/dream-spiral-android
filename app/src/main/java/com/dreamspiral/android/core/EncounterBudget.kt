@@ -40,7 +40,7 @@ class EncounterBudget(private val data: GameData) {
 
         fun rangeParams(model: EncounterModel, types: Iterable<String>): Pair<Double, Double> {
             val rng = model.ranges
-            if (model.uniformRange || !rng.containsKey("Normal")) {
+            if (model.uniformRange) {
                 return rng["Normal"] ?: (100.0 to 150.0)
             }
             var aEff: Double? = null
@@ -87,7 +87,7 @@ class EncounterBudget(private val data: GameData) {
         var hasUnlimited = false
         var supSum = 0
         for (f in floors) {
-            val s = if (f.type == "MonsterHouse") data.walkData[f.map]?.nSymbols else data.floorSupply(f.type, model)
+            val s = data.floorSupply(f.type, f.map, model)
             if (s == null) {
                 hasUnlimited = true
                 break

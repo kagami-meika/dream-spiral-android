@@ -478,9 +478,11 @@ class LiveTrackerSession {
         var curAction = ""
         var nextHint = ""
         if (meta != null && meta.floors.isNotEmpty()) {
-            val preFl = meta.floors.takeWhile { it.type != "Boss" }
+            val preFl = meta.floors.takeWhile { it.type != "Boss" }.filter { !a.inMaze || it.floor >= a.fieldNum }
             val (aEff, bEff) = EncounterBudget.rangeParams(data.model, listOf("Normal"))
-            val plan2d = engine.computeFloorBattlePlan(preFl, seg.p, aEff, bEff, if (a.inMaze) a.encDist else null)
+            val remEnc = if (a.inMaze && a.nextEnc != null && a.encDist != null) max(0.0, a.nextEnc!! - a.encDist!!) else null
+            val remP = if (a.inMaze) max(0, seg.p - deltaFights) else seg.p
+            val plan2d = engine.computeFloorBattlePlan(preFl, remP, aEff, bEff, remEnc)
             val targetFloor = if (a.inMaze) a.fieldNum else 51
             meta.floors.firstOrNull { it.floor == targetFloor }?.let {
                 curAction = describeFloor(it, meta, seg, plan2d, engine, data, lang)
@@ -490,7 +492,8 @@ class LiveTrackerSession {
             }
         }
 
-        val curBossDone = a.inMaze && seg.q >= 0 && (a.fieldNum > 55 || (a.fieldNum == 55 && snap.wins > 0))
+        val hudBossFloor = meta?.floors?.firstOrNull { it.type == "Boss" }?.floor ?: 55
+        val curBossDone = a.inMaze && seg.q >= 0 && (a.fieldNum > hudBossFloor || (a.fieldNum == hudBossFloor && snap.wins > 0))
         val nextDrops = findNextDrops(curPlan, roundIndex + 1, a.inMaze, deltaFights, seg.p, curBossDone, engine, lang, showLowRarity)
         val drift = detectDrift(roundBaseFights, roundOriginFloor, snap, meta, seg)
         val bossTip = if (seg.q >= 0) advisor.evaluateBossTip(snap, max(0, seg.q), turns) else null

@@ -18,7 +18,7 @@ data class RngState(val x: UInt, val y: UInt, val z: UInt, val w: UInt) {
             val r = (max - min).toUInt()
             if (r <= 1u) return min
             val step = (0xFFFFFFFEu / r) + 1u
-            return min + ((wi - 1u) / step).toInt()
+            return min + minOf(((wi - 1u) / step).toInt(), r.toInt() - 1)
         }
 
         fun range10000(wi: UInt): Int = ((wi - 1u) / STEP_10000).toInt()

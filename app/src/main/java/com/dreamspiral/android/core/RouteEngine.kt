@@ -539,7 +539,7 @@ class RouteEngine(private val data: GameData) {
                 var sSymPost = 0
                 var seenBoss = false
                 for (f in chain.floors) {
-                    if (f.type == "Boss") seenBoss = true
+                    if (f.type == "Boss") { seenBoss = true; continue }
                     val wl = data.walkData[f.map] ?: continue
                     if (seenBoss) sSymPost += wl.nSymbolsOnPath else sSymPre += wl.nSymbolsOnPath
                 }
@@ -573,20 +573,31 @@ class RouteEngine(private val data: GameData) {
             return res
         }
 
-        val maxDpr = 6 * mset.last()
-        val winLen = min(n1, maxDpr * 2)
-        var maxHitInWin = 0
-        var curHit = 0
-        for (i in 0 until n1) {
-            if (vvAll[i] < 500) curHit++
-            if (i >= winLen && vvAll[i - winLen] < 500) curHit--
-            if (curHit > maxHitInWin) maxHitInWin = curHit
-        }
-        val maxRate = min(18 * mset.last(), maxDpr + 2 * maxHitInWin)
         val segCapMax = segMax + 1
         val minMult = mset[0]
+        var maxRate = 1
+        var bestRateNum = 1L
+        var bestRateDen = 1L
+        for (m in mset) {
+            val dpr = 6 * m
+            val winLen = min(n1, dpr * 3)
+            var mHit = 0
+            var cHit = 0
+            for (i in 0 until n1) {
+                if (vvAll[i] < 500) cHit++
+                if (i >= winLen && vvAll[i - winLen] < 500) cHit--
+                if (cHit > mHit) mHit = cHit
+            }
+            val rM = min(18 * m, dpr + 2 * mHit)
+            if (rM > maxRate) maxRate = rM
+            if (m == mset[0] || rM.toLong() * bestRateDen > bestRateNum * m.toLong()) {
+                bestRateNum = rM.toLong()
+                bestRateDen = m.toLong()
+            }
+        }
+        val maxDrawsPerCostNum = segCapMax.toLong() * bestRateNum
 
-        fun hf(curIdx: Int, fmk: Long, tgt: Int): Int {
+        fun needDraws(curIdx: Int, fmk: Long, tgt: Int): Int {
             var need = 0
             if (quotaMode) {
                 for (k in 0 until fwN) {
@@ -601,10 +612,10 @@ class RouteEngine(private val data: GameData) {
                 val b2 = bisectRight(pidxTarget, curIdx) + (targetN - tgt) - 1
                 if (b2 < pidxTarget.size) need = max(need, pidxTarget[b2] - curIdx)
             }
-            return if (need <= 0) 0 else (need + maxRate - 1) / maxRate
+            return need
         }
-
-        fun hcFromHf(h: Int): Int = ((h + segCapMax - 1) / segCapMax) * minMult
+        fun hfFromNeed(need: Int): Int = if (need <= 0) 0 else (need + maxRate - 1) / maxRate
+        fun hcFromNeed(need: Int): Int = if (need <= 0) 0 else max(minMult, ((need.toLong() * bestRateDen + maxDrawsPerCostNum - 1L) / maxDrawsPerCostNum).toInt())
 
         val startF = if (floor0 > 0) floor0 else 0
 
@@ -624,9 +635,11 @@ class RouteEngine(private val data: GameData) {
                 var seenBoss = false
                 for (f in chain.floors) {
                     if (f.isFork) fk[f.floor] = f.selIdx
-                    if (f.type == "Boss") seenBoss = true
+                    if (f.type == "Boss") { seenBoss = true; continue }
                     if (seenBoss) postFl.add(f) else preFl.add(f)
                 }
+                val sSymPreM = symOfFloors(preFl)
+                val sSymPostM = symOfFloors(postFl)
                 metas.add(
                     SegmentMapMeta(
                         kind = kind, p = sg.p, q = sg.q, m = sg.m,
@@ -634,9 +647,9 @@ class RouteEngine(private val data: GameData) {
                         pMin = buds.pre.pMin, pFree = buds.pre.pFree,
                         pMinQ = buds.post?.pMin, pFreeQ = buds.post?.pFree,
                         detour = buds.detourHint(sg.p, max(0, sg.q)),
-                        sSym = symOfFloors(chain.floors),
-                        sSymPre = symOfFloors(preFl),
-                        sSymPost = symOfFloors(postFl),
+                        sSym = sSymPreM + sSymPostM,
+                        sSymPre = sSymPreM,
+                        sSymPost = sSymPostM,
                         forkChoices = fk,
                         floors = chain.floors
                     )
@@ -711,8 +724,9 @@ class RouteEngine(private val data: GameData) {
 
         val heap = PriorityQueue<ArNode>()
         var cnt = 0
-        val initHf = hf(idx0, 0L, 0)
-        val initHc = hcFromHf(initHf)
+        val initNeed = needDraws(idx0, 0L, 0)
+        val initHf = hfFromNeed(initNeed)
+        val initHc = hcFromNeed(initNeed)
         heap.add(ArNode(initHc, initHf, 0, 0, idx0, idx14_0, startF, 0, 0, 0L, null, s14_0, cnt++))
 
         val useFastDom = !quotaMode && targetN <= 32
@@ -841,8 +855,9 @@ class RouteEngine(private val data: GameData) {
                 val got2 = node.got + simRes.got
                 val fpts2 = node.fpts + simRes.flt
                 val fmk2 = if (quotaMode) mergeQuota(node.fmk, simRes.fmk, quotaReqs!!) else 0L
-                val hf2 = hf(i2, fmk2, got2)
-                val hc2 = hcFromHf(hf2)
+                val need2 = needDraws(i2, fmk2, got2)
+                val hf2 = hfFromNeed(need2)
+                val hc2 = hcFromNeed(need2)
                 val f2Next = ncost + hc2
                 if (f2Next > maxFields) continue
                 if (bestCost != null && f2Next > bestCost + margin) continue

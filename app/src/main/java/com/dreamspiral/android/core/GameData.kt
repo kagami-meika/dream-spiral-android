@@ -347,6 +347,13 @@ class GameData(context: Context) {
         return null
     }
 
+    fun floorSupply(ftype: String, mapLabel: String?, m: EncounterModel = model): Int? {
+        if (normType(ftype) == "MonsterHouse") {
+            return if (!mapLabel.isNullOrEmpty()) walkData[mapLabel]?.nSymbols else null
+        }
+        return floorSupply(ftype, m)
+    }
+
     companion object {
         fun normType(t: String): String = if (t == "Gold") "RareEnemy" else t
 

@@ -307,7 +307,7 @@ class MapPredictor(private val data: GameData) {
                     val before = idx
                     val r = if (fl == 51) predictEntry51(s, idx) else predictFloor(s, idx, fl, FORK_RATE_DEFAULT, fl - 1, forkPolicy)
                     emit(fl, before, r, isEntry = fl == 51)
-                    val sup = data.floorSupply(floors.last().type, model)
+                    val sup = data.floorSupply(floors.last().type, floors.last().map, model)
                     if (sup == null) { exitFloor = fl; break }
                     total += sup
                     if (total >= p) { exitFloor = fl; break }
@@ -338,7 +338,7 @@ class MapPredictor(private val data: GameData) {
                 )
                 var fl = curFloor
                 var total = 0
-                val sup0 = data.floorSupply(cmInfo.type, model)
+                val sup0 = data.floorSupply(cmInfo.type, cm, model)
                 if (sup0 == null) {
                     exitFloor = fl
                 } else {
@@ -349,7 +349,7 @@ class MapPredictor(private val data: GameData) {
                         val before = idx
                         val r = predictFloor(s, idx, fl, FORK_RATE_DEFAULT, fl - 1, forkPolicy)
                         emit(fl, before, r)
-                        val sup = data.floorSupply(floors.last().type, model)
+                        val sup = data.floorSupply(floors.last().type, floors.last().map, model)
                         if (sup == null) { exitFloor = fl; break }
                         total += sup
                         if (total >= p) { exitFloor = fl; break }
@@ -392,7 +392,7 @@ class MapPredictor(private val data: GameData) {
             var preTotal = 0
             var preInf = false
             for (f in floors) {
-                val sup = data.floorSupply(f.type, model)
+                val sup = data.floorSupply(f.type, f.map, model)
                 if (sup == null) { preInf = true; break }
                 preTotal += sup
             }
@@ -401,7 +401,7 @@ class MapPredictor(private val data: GameData) {
                 val r = predictFloor(s, idx, fl, FORK_RATE_DEFAULT, fl - 1, forkPolicy)
                 emit(fl, before, r)
                 if (!preInf) {
-                    val sup = data.floorSupply(floors.last().type, model)
+                    val sup = data.floorSupply(floors.last().type, floors.last().map, model)
                     if (sup == null) preInf = true else preTotal += sup
                 }
             }
@@ -424,7 +424,7 @@ class MapPredictor(private val data: GameData) {
                     val before = idx
                     val r = predictFloor(s, idx, fl, FORK_RATE_DEFAULT, fl - 1, forkPolicy)
                     emit(fl, before, r)
-                    val sup = data.floorSupply(floors.last().type, model)
+                    val sup = data.floorSupply(floors.last().type, floors.last().map, model)
                     if (sup == null) { exitFloor = fl; break }
                     acc += sup
                     exitFloor = fl

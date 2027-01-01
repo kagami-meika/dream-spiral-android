@@ -16,7 +16,7 @@ data class RngState(val x: UInt, val y: UInt, val z: UInt, val w: UInt) {
 
         fun range(wi: UInt, min: Int, max: Int): Int {
             val r = (max - min).toUInt()
-            if (r == 0u) return min
+            if (r <= 1u) return min
             val step = (0xFFFFFFFEu / r) + 1u
             return min + ((wi - 1u) / step).toInt()
         }

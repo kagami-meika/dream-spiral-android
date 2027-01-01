@@ -72,7 +72,7 @@ object AdbLiveSaveReader {
                 if (permille < minPermille) minPermille = permille
                 valid++
             }
-            if (valid == 6) minPermille else -1
+            if (valid > 0) minPermille else -1
         } catch (_: Throwable) {
             -1
         }

@@ -132,13 +132,12 @@ class MapPredictor(private val data: GameData) {
 
     data class Quad<A, B, C, D>(val a: A, val b: B, val c: C, val d: D)
 
-    private fun pickTypeIdx(cands: List<String>, policy: String): Int {
+    private fun pickByDrawnMaps(candMaps: List<String>, policy: String): Int {
         val isMax = policy == "max"
         var bestIdx = 0
-        var bestVal = if (isMax) data.getTypeLSpan(cands[0]).second else data.getTypeLSpan(cands[0]).first
-        for (i in 1 until cands.size) {
-            val span = data.getTypeLSpan(cands[i])
-            val v = if (isMax) span.second else span.first
+        var bestVal = data.walkL(candMaps[0])
+        for (i in 1 until candMaps.size) {
+            val v = data.walkL(candMaps[i])
             if (if (isMax) v > bestVal else v < bestVal) {
                 bestVal = v
                 bestIdx = i
@@ -155,6 +154,7 @@ class MapPredictor(private val data: GameData) {
         curFloor: Int? = null,
         forkPolicy: String = "min"
     ): FloorPredictResult {
+        val startIdx = idx0
         var s = s0
         var idx = idx0
         val isBoss = floor % 5 == 0
@@ -174,7 +174,6 @@ class MapPredictor(private val data: GameData) {
 
         val cands = ArrayList<String>(2)
         var selIdx = 0
-        var collided = false
 
         if (fork) {
             val r1 = drawWeighted(s, idx, floor, "fork")
@@ -186,13 +185,11 @@ class MapPredictor(private val data: GameData) {
             cands.add(t1)
             cands.add(t2)
             if (t1 == t2) {
-                collided = true
                 val r3 = drawWeighted(s, idx, floor, "fork")
                 s = r3.c
                 idx = r3.d
                 cands[1] = r3.a
             }
-            selIdx = pickTypeIdx(cands, forkPolicy)
         } else {
             val r1 = drawWeighted(s, idx, floor, "draw")
             s = r1.c
@@ -200,21 +197,37 @@ class MapPredictor(private val data: GameData) {
             cands.add(r1.a)
         }
 
-        val selType = cands[selIdx]
-        val (mapLabel, mapV, sEnd, idxEnd) = drawMap(s, idx, selType)
-        s = sEnd
-        idx = idxEnd
-
+        val mapLabel: String
+        val mapV: Int
         var mapsByCand: LinkedHashMap<String, String>? = null
         if (cands.size > 1) {
+            idx += 1
+            s = s.fwd()
+            val mapWord = s.w
+            val candMaps = ArrayList<String>(cands.size)
+            val candVs = IntArray(cands.size)
             mapsByCand = LinkedHashMap(cands.size)
-            for (t in cands) {
+            for (i in cands.indices) {
+                val t = cands[i]
                 val arr = MAPS.getValue(t)
-                mapsByCand[t] = if (mapV < arr.size) arr[mapV] else arr.last()
+                val v = RngState.range(mapWord, 0, arr.size)
+                val mp = arr[v]
+                candMaps.add(mp)
+                candVs[i] = v
+                mapsByCand[t] = mp
             }
+            selIdx = pickByDrawnMaps(candMaps, forkPolicy)
+            mapLabel = candMaps[selIdx]
+            mapV = candVs[selIdx]
+        } else {
+            val (lbl, v, sEnd, idxEnd) = drawMap(s, idx, cands[0])
+            s = sEnd
+            idx = idxEnd
+            mapLabel = lbl
+            mapV = v
         }
 
-        val consumedHint = if (!fork) 3 else if (collided && cands.size > 1) 5 else 4
+        val consumedHint = idx - startIdx
         return FloorPredictResult(
             floor = floor,
             type = if (cands.size == 1) cands[0] else "FORK",

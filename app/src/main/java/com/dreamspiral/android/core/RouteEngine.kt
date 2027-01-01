@@ -740,6 +740,7 @@ class RouteEngine(private val data: GameData) {
         var bestEndIdx = -1
         var pops = 0
         var exact = false
+        var budgetExceeded = false
         var cancelled = false
         val margin = if (collectPlans == 1) 0 else 2
 
@@ -764,7 +765,7 @@ class RouteEngine(private val data: GameData) {
             }
             if (node.cost >= maxFields || node.curIdx > hiIdx) continue
             pops++
-            if (pops > nodeBudget) break
+            if (pops > nodeBudget) { budgetExceeded = true; break }
             if (pops % 3000 == 0) onProgress?.invoke(pops, bestCost)
 
             if (quotaMode) {
@@ -877,6 +878,9 @@ class RouteEngine(private val data: GameData) {
                 val nextSegs = SegLink(op, node.segs, (node.segs?.count ?: 0) + 1)
                 heap.add(ArNode(f2Next, nfields + hf2, ncost, nfields, i2, mc.idx14, 0, got2, fpts2, fmk2, nextSegs, mc.s14, cnt++))
             }
+        }
+        if (!cancelled && nodeBudget > 0 && !budgetExceeded && foundPlans.isNotEmpty()) {
+            exact = true
         }
 
         val elapsed = (System.nanoTime() - t0) / 1e9
